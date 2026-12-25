@@ -1,0 +1,2 @@
+# GitHub Pages: çalışma belgeleri sitede sayfa olarak yayımlanmasın
+exclude: [AGENTS.md, CLAUDE.md, README.md]

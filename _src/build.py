@@ -4,7 +4,7 @@ Uygulama bilgisi: _src/apps.py   Yasal metinler: _src/legal/*.json   Görünüm:
 import os,json,html,re,glob
 from apps import APPS,GROUPS
 from figures import FIG,tour
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BASE='https://cod-exa.github.io/'; V='3.0.6'; MAIL='exaque2@gmail.com'
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); BASE='https://cod-exa.github.io/'; V='3.1'; MAIL='exaque2@gmail.com'
 e=lambda s:html.escape(s,quote=True)
 def u(t,tag='span',cls=''): c=f' class="{cls}"' if cls else ''; return f'<{tag}{c} data-u="en">{t[0]}</{tag}><{tag}{c} data-u="tr" lang="tr">{t[1]}</{tag}>'
 def T(t,tag='span',cls=''): return u((e(t[0]),e(t[1])),tag,cls) if t[0]!=t[1] else (f'<{tag}>{e(t[0])}</{tag}>' if tag!='span' else e(t[0]))
@@ -16,7 +16,7 @@ FIX={'hanoikulesi':'cobalt','one-line-math-game':'orange','lights-out':'violet',
 col=lambda s:'c-'+FIX.get(s,COL[[a['slug'] for a in APPS].index(s)%7])
 LIVE=[a for a in APPS if a['status']=='live']
 def page(path,title,desc,body,cur='',extra='',noindex=False,plain=False,c='c-yellow'):
-    d=path.count('/'); r='../'*d; canon=BASE+(path[:-10] if path.endswith('index.html') else path)
+    d=path.count('/'); r='/' if path=='404.html' else '../'*d; canon=BASE+(path[:-10] if path.endswith('index.html') else path)
     nav=[('products.html',('Apps','Uygulamalar'),'apps'),('index.html#teachers',('For teachers','Öğretmenler için'),''),('index.html#about',('About','Hakkında'),'')]
     n=''.join(f'<a href="{r}{h}"{" aria-current=page" if k and k==cur else ""}>{T(t)}</a>' for h,t,k in nav)
     out=f'''<!doctype html>
@@ -117,7 +117,11 @@ for a in APPS:
     page(f'{s}/index.html',(f"{a['name'][0]} | CodExa",f"{a['name'][1]} | CodExa"),a['line'][0]+' '+a['why'][0][:110].rsplit(' ',1)[0]+'…',b,extra=x,c=col(s))
 # eski adresler
 def redirect(path,to,name): open(f'{R}/{path}','w').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{name} | CodExa</title><meta http-equiv="refresh" content="0; url={to}"><link rel="canonical" href="{BASE}{to.replace("../","")}"><script>location.replace("{to}"+location.search)</script></head><body><p><a href="{to}">{name}</a></p></body></html>\n')
-redirect('hamiltonian-path-puzzle-math-game/index.html','../path-atlas/index.html','Path Atlas'); redirect('hanoi-kulesi/index.html','../hanoikulesi/index.html','Hanoi Tower')
+redirect('hanoi-kulesi/index.html','../hanoikulesi/index.html','Hanoi Tower')
+KALDIRILAN=['path-atlas','hamiltonian-path-puzzle-math-game','magneticmaze','pixel-garden']  # siteden çıkan projeler: eski adresleri listeye gider
+for k in KALDIRILAN:
+    for f in ('index','privacy','terms','support','delete-account'): os.makedirs(f'{R}/{k}',exist_ok=True); redirect(f'{k}/{f}.html','../products.html','All apps')
+page('404.html',('Page not found | CodExa','Sayfa bulunamadı | CodExa'),'This page does not exist.',f'''<section class="c-yellow page"><div class="w" style="padding-block:clamp(40px,8vw,120px)"><h1>{T(('This page is not here','Bu sayfa burada yok'))}</h1><p class="intro">{T(('The address may have changed. Every app is in the list.','Adres değişmiş olabilir. Bütün uygulamalar listede.'))}</p><div class="row" style="margin-top:32px"><a class="btn" href="/products.html">{T(('See all apps','Bütün uygulamalar'))}</a></div></div></section>''',noindex=True)
 # ---------- destek dizini
 page('support.html',('Support by app | CodExa','Uygulamaya göre destek | CodExa'),'Support, privacy and data deletion pages for every CodExa app.',f'''<section class="c-yellow page"><div class="w" style="padding-block:clamp(28px,5vw,72px) clamp(40px,5vw,72px)"><h1>{T(('Support','Destek'))}</h1><p class="intro">{T(('Find your app below, or write to us with the app name and your device.','Aşağıdan uygulamanı bul ya da uygulamanın adı ve cihazınla birlikte bize yaz.'))} <a href="mailto:{MAIL}">{MAIL}</a></p></div></section>
 <section class="w" style="padding-bottom:120px"><ul class="sup">{''.join(f'<li><b>{ic(a,"",40)}<span>{T(a["name"])}</span></b><span class="links">'+''.join(f'<a href="{a["slug"]}/{f}">{T(t)}</a>' for f,t in has(a["slug"]))+'</span></li>' for a in sorted(APPS,key=lambda a:a["name"][0].lower()))}</ul></section>''')

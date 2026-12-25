@@ -2,6 +2,8 @@
 
 Canlı adres: https://cod-exa.github.io
 
+**Ajanlar ve yeni uygulama ekleyecekler:** önce [AGENTS.md](AGENTS.md).
+
 Site tek kaynaktan üretilir. Üretilen HTML dosyalarını elle değiştirme; bir sonraki üretimde silinir.
 
 | Değiştirmek istediğin | Dosya |
@@ -11,7 +13,9 @@ Site tek kaynaktan üretilir. Üretilen HTML dosyalarını elle değiştirme; bi
 | Sayfa düzeni, ana sayfa metinleri | `_src/build.py` |
 | Görünüm ve davranış | `assets/v2/live.css`, `assets/v2/site.js` |
 
-Üretmek için: `python3 _src/build.py`
+Güncel mağaza durumu: `python3 _src/durum.py`  
+Üretmek için: `python3 _src/build.py`  
+Yayından önce: `python3 _src/kontrol.py`
 
 Kurallar:
 - Yayına çıkan uygulamada `status` alanını sil ve `play` / `ios` kimliğini ekle. Mağaza sayfası açılmadan ekleme.
