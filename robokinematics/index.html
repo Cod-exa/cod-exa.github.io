@@ -1,122 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-ui="en" data-title-en="RoboKinematics | CodExa" data-title-tr="RoboKinematics | CodExa">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11121c">
-  <meta name="description" content="Build a battle robot, balance its weight and blast waves of retro arcade enemies. Plays offline in 23 languages.">
-  <title>RoboKinematics: Bot Shooter — RoboKinematics — CodExa</title>
-  <link rel="canonical" href="https://cod-exa.github.io/robokinematics/index.html">
-  <link rel="icon" href="assets/app-icon-192.png">
-  <link rel="apple-touch-icon" href="assets/app-icon-192.png">
-
-  <meta property="og:title" content="RoboKinematics: Bot Shooter — CodExa">
-  <meta property="og:description" content="Build a battle robot, balance its weight and blast waves of retro arcade enemies. Plays offline in 23 languages.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cod-exa.github.io/robokinematics/index.html">
-  <meta property="og:image" content="https://cod-exa.github.io/robokinematics/assets/app-icon-512.png">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="../brand-system.css">
-  <link rel="stylesheet" href="site.css?v=20261031-1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoboKinematics | CodExa</title><meta name="description" content="Build a robot. Bolt on too much and it tips over. Put a heavy hammer on the front and the robot leans forward and fires slower. Add a counterweight at the back…">
+<link rel="canonical" href="https://cod-exa.github.io/robokinematics/"><link rel="icon" href="../assets/v2/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="RoboKinematics | CodExa"><meta property="og:description" content="Build a robot. Bolt on too much and it tips over. Put a heavy hammer on the front and the robot leans forward and fires slower. Add a counterweight at the back…"><meta property="og:type" content="website"><meta property="og:url" content="https://cod-exa.github.io/robokinematics/"><meta property="og:image" content="https://cod-exa.github.io/assets/v2/share.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffce1f">
+<link rel="preload" href="../assets/v2/type/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v2/live.css?v=3.0.6"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RoboKinematics", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "description": "Build a robot. Bolt on too much and it tips over.", "url": "https://cod-exa.github.io/robokinematics/", "author": {"@type": "Organization", "name": "CodExa"}}</script>
 </head>
-<body data-title-tr="RoboKinematics: Bot Shooter" data-title-en="RoboKinematics: Bot Shooter" data-desc-tr="Robotunu parçalardan kur, ağırlığını dengele ve retro arcade dalgalarını yok et. Çevrimdışı oynanır, 23 dil." data-desc-en="Build a battle robot, balance its weight and blast waves of retro arcade enemies. Plays offline in 23 languages.">
-
-  <!-- Ambient Glow Orbs -->
-  <div class="bg-glow-orb orb-cyan"></div>
-  <div class="bg-glow-orb orb-pink"></div>
-
-  <!-- Header -->
-  <header class="vc-header">
-    <div class="shell vc-header-inner">
-      <a class="vc-brand" href="index.html">
-        <img src="assets/app-icon-192.png" alt="RoboKinematics Logo" class="vc-brand-icon" width="38" height="38">
-        <span>RoboKinematics</span>
-        <span class="vc-badge-live">BOT SHOOTER</span>
-      </a>
-      <div class="vc-header-right">
-        <div class="lang-switch" aria-label="Language selector">
-          <button type="button" class="lang-btn" data-lang="tr">TR</button>
-          <button type="button" class="lang-btn active" data-lang="en">EN</button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Sub Navigation -->
-  <div class="shell">
-    <nav class="vc-subnav" aria-label="RoboKinematics Menü">
-      <a href="index.html" aria-current="page">
-        <span data-language="tr">Ana Sayfa</span><span data-language="en">Home</span>
-      </a>
-      <a href="privacy.html">
-        <span data-language="tr">Gizlilik</span><span data-language="en">Privacy</span>
-      </a>
-      <a href="terms.html">
-        <span data-language="tr">Kullanım Koşulları</span><span data-language="en">Terms</span>
-      </a>
-      <a href="support.html">
-        <span data-language="tr">Destek & SSS</span><span data-language="en">Support & FAQ</span>
-      </a>
-      <a href="delete-account.html">
-        <span data-language="tr">Veri Silme</span><span data-language="en">Data Deletion</span>
-      </a>
-    </nav>
-  </div>
-
-  <main id="main" class="shell document">
-    <div data-language="tr" lang="tr">
-      <div class="vc-eyebrow">iPhone, iPad ve Android • Retro dikey atış oyunu • Hesap gerekmez</div>
-      <h1>Kur. Dengele. Patlat.</h1>
-      <p class="lead">RoboKinematics, garajının önemli olduğu retro 3D bir dikey atış oyunudur. Robotunu testere, çekiç, robot kolu, batarya, tekerlek, palet ve yardımcı drone gibi parçalardan kur; her parçanın gerçek bir ağırlığı vardır.</p>
-      <ul>
-        <li><strong>Gerçek fizik garajı:</strong> Kütle merkezi ve destek tabanı canlı görünür. Öne ağır bir çekiç takarsan robot öne devrilir ve yavaş ateş eder; karşı ağırlık ekle, denge geri gelsin.</li>
-        <li><strong>Kendi nişan alan kol:</strong> İki eklemli robot kolu en yakın düşmanı kendisi hedefler.</li>
-        <li><strong>3 dünyada 30 bölüm:</strong> Hurdalık, Dökümhane ve Yörünge Platformu; taretleri tek tek yok edilebilen çok parçalı boss'lar.</li>
-        <li><strong>Daha fazla mod:</strong> Herkes için aynı dalgaların olduğu Günlük Meydan Okuma ve her 5 dalgada bir boss'lu Sonsuz mod.</li>
-        <li><strong>Fizik Kartı:</strong> Kütle merkezi, devirme torku (τ = M·g·x) ve kol açılarını kendi robotunun sayılarıyla gösterir.</li>
-        <li><strong>Çevrimdışı, 23 dil, hesap gerekmez.</strong> Ücretsiz; isteğe bağlı reklamlar ve uygulama içi satın almalar içerir.</li>
-      </ul>
-      <p><span class="vc-cta soon" style="cursor:default">Yakında Google Play ve App Store'da</span></p>
-    </div>
-    <div data-language="en" lang="en">
-      <div class="vc-eyebrow">iPhone, iPad &amp; Android • Retro vertical shooter • No account needed</div>
-      <h1>Build it. Balance it. Blast it.</h1>
-      <p class="lead">RoboKinematics is a retro 3D vertical shoot 'em up where your garage matters. Build your robot from saws, hammers, robot arms, batteries, wheels, treads and escort drones, and every part has real weight.</p>
-      <ul>
-        <li><strong>A real physics garage:</strong> See the center of mass and support base live. Bolt a heavy hammer to the front and your robot tips forward and fires slower; add a counterweight and it is back in balance.</li>
-        <li><strong>An arm that aims itself:</strong> The two-joint robot arm targets the nearest enemy on its own.</li>
-        <li><strong>30 stages in 3 worlds:</strong> Scrapyard, Foundry and Orbital Platform, with multi-part bosses whose turrets you can destroy one by one.</li>
-        <li><strong>More ways to play:</strong> A Daily Challenge with the same waves for every player, and an Endless mode with a boss every 5 waves.</li>
-        <li><strong>Physics Card:</strong> Shows center of mass, tipping torque (τ = M·g·x) and arm angles using your own build's numbers.</li>
-        <li><strong>Offline, 23 languages, no account needed.</strong> Free to play with optional ads and in-app purchases.</li>
-      </ul>
-      <p><span class="vc-cta soon" style="cursor:default">Coming soon to Google Play and the App Store</span></p>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer class="vc-footer">
-    <div class="shell vc-footer-inner">
-      <div>
-        <strong>RoboKinematics</strong> by <a href="../index.html" style="color:#fff;text-decoration:none;">CodExa</a> — Build it. Balance it. Blast it.
-      </div>
-      <div class="vc-footer-links">
-        <a href="privacy.html"><span data-language="tr">Gizlilik</span><span data-language="en">Privacy</span></a>
-        <a href="terms.html"><span data-language="tr">Koşullar</span><span data-language="en">Terms</span></a>
-        <a href="support.html"><span data-language="tr">Destek</span><span data-language="en">Support</span></a>
-        <a href="delete-account.html"><span data-language="tr">Veri Silme</span><span data-language="en">Data Deletion</span></a>
-        <a href="../products.html"><span data-language="tr">Tüm Ürünler</span><span data-language="en">All Products</span></a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="language.js"></script>
-  <script src="../brand-shell.js"></script>
+<body>
+<a class="skip" href="#main"><span data-u="en">Skip to content</span><span data-u="tr" lang="tr">İçeriğe geç</span></a>
+<div class="enter c-cobalt" aria-hidden="true"></div><div class="rods" aria-hidden="true"></div>
+<header class="top c-cobalt"><div class="w"><a class="logo" href="../index.html"><svg viewBox="0 0 33 33" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="#ff85b8"/><path d="M24 1l8 14H16z" fill="#2b46f2"/><circle cx="8" cy="25" r="7" fill="#2ad196"/><rect x="17" y="18" width="15" height="14" rx="7" fill="#1b1440"/></svg>CodExa</a><nav aria-label="Main"><a href="../products.html"><span data-u="en">Apps</span><span data-u="tr" lang="tr">Uygulamalar</span></a><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></nav><div class="lang"><button type="button" value="en" aria-pressed="true" aria-label="English">EN</button><button type="button" value="tr" aria-pressed="false" aria-label="Türkçe">TR</button></div></div></header>
+<main id="main">
+<div class="c-cobalt"><div class="w crumb"><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></div>
+<section class="w ahead"><div><img class="ic" src="assets/app-icon-192.png" alt="" width="76" height="76"><h1>RoboKinematics</h1><p class="sub"><span data-u="en">Build a robot. Bolt on too much and it tips over.</span><span data-u="tr" lang="tr">Robotunu kur. Fazla yüklersen devrilir.</span></p><div class="row"><a class="btn" href="https://apps.apple.com/app/id6829465441" rel="noopener">App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.codexa.robokinematics" rel="noopener">Google Play</a></div></div><div><p class="eqb" style="--n:9"><span class="fx eq"><i>τ</i> = <i>m g x</i></span></p></div></section></div>
+<section class="sec"><div class="w two"><h2 class="mid"><span data-u="en">Center of mass</span><span data-u="tr" lang="tr">Kütle merkezi</span></h2><p class="state"><span data-u="en">Put a heavy hammer on the front and the robot leans forward and fires slower. Add a counterweight at the back and it settles.</span><span data-u="tr" lang="tr">Öne ağır bir çekiç takarsan robot öne eğilir ve yavaş ateş eder. Arkaya karşı ağırlık ekleyince dengelenir.</span></p></div></section><section class="sec" style="padding-top:0"><div class="w two"><h2 class="mid"><span data-u="en">What you do</span><span data-u="tr" lang="tr">Ne yaparsın?</span></h2><ul class="do"><li class="c-yellow"><span data-u="en">See the center of mass move as you build</span><span data-u="tr" lang="tr">Kurarken kütle merkezinin kaydığını gör</span></li><li class="c-sky"><span data-u="en">30 stages in three worlds</span><span data-u="tr" lang="tr">Üç dünyada 30 bölüm</span></li><li class="c-green"><span data-u="en">A daily challenge with the same waves for everyone</span><span data-u="tr" lang="tr">Herkes için aynı dalgalarla günlük görev</span></li></ul></div></section>
+<section class="sec"><div class="w"><h2 class="mid" style="margin-bottom:40px"><span data-u="en">Close to this idea</span><span data-u="tr" lang="tr">Bu fikre yakın olanlar</span></h2><div><article class="app c-green" data-g="shape" data-t="curvesight curvesight photograph a fountain and get the equation of its curve. bir fıskiyenin fotoğrafını çek, eğrisinin denklemini al. curve fitting eğri uydurma"><img class="ic" src="../vibecam/assets/app-icon-192.png" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../vibecam/index.html">CurveSight</a></h3><p class="id"><span data-u="en">Curve fitting</span><span data-u="tr" lang="tr">Eğri uydurma</span></p></div><p class="d"><span data-u="en">Photograph a fountain and get the equation of its curve.</span><span data-u="tr" lang="tr">Bir fıskiyenin fotoğrafını çek, eğrisinin denklemini al.</span></p><div class="st"><a href="https://apps.apple.com/app/id6824065790" rel="noopener" aria-label="CurveSight, App Store">App Store</a></div></article><article class="app c-yellow" data-g="shape" data-t="stacking balance stacking balance stack uneven blocks without losing the tower. farklı ağırlıktaki blokları kuleyi yıkmadan üst üste koy. balance denge"><img class="ic" src="../stackingbalance/assets/app-icon.png" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../stackingbalance/index.html">Stacking Balance</a></h3><p class="id"><span data-u="en">Balance</span><span data-u="tr" lang="tr">Denge</span></p></div><p class="d"><span data-u="en">Stack uneven blocks without losing the tower.</span><span data-u="tr" lang="tr">Farklı ağırlıktaki blokları kuleyi yıkmadan üst üste koy.</span></p><div class="st"><a href="https://play.google.com/store/apps/details?id=com.codexa.stackingbalance" rel="noopener" aria-label="Stacking Balance, Google Play">Google Play</a></div></article><article class="app c-violet" data-g="patterns shape" data-t="vibecam vibecam a camera that repaints the world with equations. dünyayı denklemlerle yeniden boyayan bir kamera. patterns from equations denklemlerden doğan desenler"><img class="ic" src="../vibecam-android/assets/app-icon.jpg" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../vibecam-android/index.html">VibeCam</a></h3><p class="id"><span data-u="en">Patterns from equations</span><span data-u="tr" lang="tr">Denklemlerden doğan desenler</span></p></div><p class="d"><span data-u="en">A camera that repaints the world with equations.</span><span data-u="tr" lang="tr">Dünyayı denklemlerle yeniden boyayan bir kamera.</span></p><div class="st"><a href="https://play.google.com/store/apps/details?id=com.matemania.vibecam" rel="noopener" aria-label="VibeCam, Google Play">Google Play</a></div></article></div>
+<p class="links" style="margin-top:48px"><a href="privacy.html"><span data-u="en">Privacy</span><span data-u="tr" lang="tr">Gizlilik</span></a><a href="terms.html"><span data-u="en">Terms</span><span data-u="tr" lang="tr">Koşullar</span></a><a href="support.html"><span data-u="en">Support</span><span data-u="tr" lang="tr">Destek</span></a><a href="delete-account.html"><span data-u="en">Delete account or data</span><span data-u="tr" lang="tr">Hesap veya veri silme</span></a></p></div></section>
+</main>
+<footer class="foot c-cobalt"><div class="w"><div><h2>CodExa</h2><p><span data-u="en">Math, logic and classroom apps, made in Türkiye.</span><span data-u="tr" lang="tr">Matematik, mantık ve sınıf uygulamaları. Türkiye’de yapılıyor.</span></p><p><a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a></p></div>
+<div><h3><span data-u="en">Explore</span><span data-u="tr" lang="tr">Keşfet</span></h3><ul><li><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></li><li><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a></li><li><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></li></ul></div>
+<div><h3><span data-u="en">Help and privacy</span><span data-u="tr" lang="tr">Destek ve gizlilik</span></h3><ul><li><a href="../support.html"><span data-u="en">Support by app</span><span data-u="tr" lang="tr">Uygulamaya göre destek</span></a></li><li><a href="../privacy_policy.html"><span data-u="en">General privacy policy</span><span data-u="tr" lang="tr">Genel gizlilik politikası</span></a></li></ul></div></div></footer>
+<script src="../assets/v2/site.js?v=3.0.6"></script>
 </body>
 </html>

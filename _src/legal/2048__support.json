@@ -1,0 +1,7 @@
+{
+ "path": "2048/support.html",
+ "docs": {
+  "en": "<h1>Support &amp; Help</h1>\n<h2>FREQUENTLY ASKED QUESTIONS / FAQ</h2>\n<p>How do you play 2048?</p>\n<p>Swipe to move tiles across the grid. When two tiles with the same number touch, they merge into one (2+2=4, 1024+1024=2048).</p>\n<p>Does the game end when reaching the 2048 tile?</p>\n<p>No! Reaching the 2048 tile unlocks continuous play toward 4096, 8192, and higher personal records.</p>\n<p>Are different board sizes available?</p>\n<p>Yes! Choose between 3x3 (Fast), 4x4 (Classic), 5x5 (Large), and 6x6 (Giant) board options.</p>\n<h2>SEND SUPPORT REQUEST / CONTACT US</h2>\n<p>Your Name</p>\n<p>Your Email Address</p>\n<p>Your Issue or Request / Message</p>",
+  "tr": "<h1>Destek ve Yardım</h1>\n<h2>SIKÇA SORULAN SORULAR / FAQ</h2>\n<p>2048 oyunu nasıl oynanır?</p>\n<p>Parmağınızı kaydırarak kareleri hareket ettirin. Aynı sayıya sahip iki kare temas ettiğinde birleşerek toplamlarına eşit yeni bir kare oluşturur (2+2=4, 1024+1024=2048).</p>\n<p>2048 karesine ulaştıktan sonra oyun sona erer mi?</p>\n<p>Hayır! 2048 karesini oluşturduktan sonra 4096, 8192 ve daha yüksek rekorlara doğru oynamaya kesintisiz devam edebilirsiniz.</p>\n<p>Farklı tahta boyutları mevcut mu?</p>\n<p>Evet! 3x3 (Hızlı), 4x4 (Klasik), 5x5 (Büyük) ve 6x6 (Dev) tahta seçenekleriyle farklı stratejiler deneyimleyebilirsiniz.</p>\n<h2>DESTEK TALEBİ GÖNDER / CONTACT US</h2>\n<p>Adınız / Your Name</p>\n<p>E-posta Adresiniz / Your Email</p>\n<p>Sorununuz veya Talebiniz / Message</p>"
+ }
+}

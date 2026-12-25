@@ -1,128 +1,51 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" data-ui="en" data-title-en="Delete account or data: Math Meadow | CodExa" data-title-tr="Hesap veya veri silme: Math Meadow | CodExa">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f4fbf5">
-  <meta name="description" content="Math Meadow hesap ve veri silme rehberi: hesapsız mimari, yerel verileri sıfırlama adımları ve Google Play veri güvenliği açıklamaları.">
-  <title>Hesap ve veri silme — Math Meadow — CodExa</title>
-  <link rel="canonical" href="https://cod-exa.github.io/math-meadow/delete-account.html">
-  <link rel="icon" type="image/svg+xml" href="assets/app-icon.svg">
-  <meta property="og:title" content="Math Meadow — Hesap ve veri silme">
-  <meta property="og:description" content="Math Meadow hesap ve veri silme rehberi: hesapsız mimari, yerel verileri sıfırlama adımları ve Google Play veri güvenliği açıklamaları.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cod-exa.github.io/math-meadow/delete-account.html">
-  <link rel="stylesheet" href="../assets/css/project-template.css">
-  <link rel="stylesheet" href="../brand-system.css">
-  <link rel="stylesheet" href="site.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete account or data: Math Meadow | CodExa</title><meta name="description" content="Delete account or data information for Math Meadow.">
+<link rel="canonical" href="https://cod-exa.github.io/math-meadow/delete-account.html"><link rel="icon" href="../assets/v2/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Delete account or data: Math Meadow | CodExa"><meta property="og:description" content="Delete account or data information for Math Meadow."><meta property="og:type" content="website"><meta property="og:url" content="https://cod-exa.github.io/math-meadow/delete-account.html"><meta property="og:image" content="https://cod-exa.github.io/assets/v2/share.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffce1f">
+<link rel="preload" href="../assets/v2/type/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v2/live.css?v=3.0.6">
 </head>
-<body data-title-tr="Hesap ve veri silme" data-title-en="Account and data deletion" data-desc-tr="Math Meadow hesap ve veri silme rehberi: hesapsız mimari, yerel verileri sıfırlama adımları ve Google Play veri güvenliği açıklamaları." data-desc-en="Math Meadow account and data deletion guide: accountless architecture, local data reset steps, and Google Play Data Safety compliance.">
-  <a class="skip-link" href="#main"><span data-language="tr" lang="tr">İçeriğe geç</span><span data-language="en" lang="en">Skip to content</span></a>
-
-  <header class="mm-header">
-    <div class="shell header-inner nav-inner">
-      <a class="cx-brand" href="../index.html"><span class="cx-mark" aria-hidden="true" style="background:#2e7d32;color:#fff">C</span>CodExa</a>
-      <a class="all-products" href="../products.html" data-i18n="all_products"><span data-language="tr" lang="tr">Tüm ürünler ↗</span><span data-language="en" lang="en">All products ↗</span></a>
-    </div>
-  </header>
-
-  <div class="shell">
-    <nav class="project-nav" aria-label="Math Meadow">
-      <a href="index.html" data-i18n="nav_app"><span data-language="tr" lang="tr">Uygulama</span><span data-language="en" lang="en">App</span></a>
-      <a href="privacy.html" data-i18n="nav_privacy"><span data-language="tr" lang="tr">Gizlilik</span><span data-language="en" lang="en">Privacy</span></a>
-      <a href="terms.html" data-i18n="nav_terms"><span data-language="tr" lang="tr">Koşullar</span><span data-language="en" lang="en">Terms</span></a>
-      <a href="support.html" data-i18n="nav_support"><span data-language="tr" lang="tr">Destek</span><span data-language="en" lang="en">Support</span></a>
-      <a href="delete-account.html" aria-current="page" data-i18n="nav_deletion"><span data-language="tr" lang="tr">Hesap ve veri silme</span><span data-language="en" lang="en">Account & data deletion</span></a>
-    </nav>
-  </div>
-
-  <main id="main" class="shell">
-    <article class="document">
-      <p class="eyebrow" style="color:var(--accent-green-dark);font-weight:700">Math Meadow (codexa.math_meadow)</p>
-
-      <!-- Turkish Account & Data Deletion -->
-      <div data-language="tr" lang="tr">
-        <h1>Hesap ve Veri Silme Rehberi</h1>
-        <p class="updated">Son güncelleme: 12 Eylül 2026</p>
-        <p class="notice-banner">Google Play Veri Güvenliği (Data Safety) standartları uyarınca, <strong>Math Meadow</strong> uygulamasının veri saklama ve silme prosedürleri aşağıda şeffafça açıklanmıştır.</p>
-
-        <section>
-          <h2>1. Kullanıcı Hesabı Bulunmamaktadır</h2>
-          <p>Math Meadow, kayıt ve giriş gerektirmeyen (hesapsız) bir mimari ile geliştirilmiştir. Kullanıcılardan e-posta, şifre, telefon numarası veya profil bilgisi istenmez. Bu nedenle, sunucularımızda saklanan veya silinmesi gereken herhangi bir kullanıcı hesabı veya kimlik kaydı <strong>bulunmamaktadır</strong>.</p>
-        </section>
-
-        <section>
-          <h2>2. Yerel Verileri Cihazdan Tamamen Silme Adımları</h2>
-          <p>Çocuğunuzun çözdüğü matematik alıştırmaları, seviye kilitleri, yıldızları ve bahçe çiçekleri yalnızca Android cihazınızın yerel depolama alanında saklanır. Bu verileri tamamen temizlemek için aşağıdaki adımları izleyebilirsiniz:</p>
-          
-          <h3>Yöntem A: Android Ayarları Üzerinden Verileri Temizleme</h3>
-          <ol style="padding-inline-start:1.4em;margin-bottom:16px;line-height:1.7">
-            <li>Cihazınızın <strong>Ayarlar (Settings)</strong> menüsünü açın.</li>
-            <li><strong>Uygulamalar (Apps)</strong> veya <strong>Uygulama Yöneticisi</strong> bölümüne gidin.</li>
-            <li>Listeden <strong>Math Meadow</strong> uygulamasını seçin.</li>
-            <li><strong>Depolama ve Önbellek (Storage & Cache)</strong> seçeneğine dokunun.</li>
-            <li><strong>Verileri Temizle (Clear Data / Clear Storage)</strong> butonuna dokunarak onaylayın.</li>
-          </ol>
-          <p>Bu işlem sonucunda cihazdaki tüm ilerleme anında ve kalıcı olarak sıfırlanır.</p>
-
-          <h3>Yöntem B: Uygulamayı Cihazdan Kaldırma</h3>
-          <p>Uygulamayı cihazınızdan sildiğinizde (uninstall), işletim sistemi uygulamaya ait tüm yerel verileri, kayıtları ve tercihleri otomatik olarak cihazdan tamamen siler.</p>
-        </section>
-
-        <section>
-          <h2>3. Sunucu Düzeyinde Veri Talepleri</h2>
-          <p>CodExa sunucularında hiçbir kişisel veri tutulmadığından, tarafımızdan silinecek bir veri tabanı kaydı yoktur. Buna rağmen herhangi bir sorunuz olursa <a href="mailto:exaque2@gmail.com?subject=Math%20Meadow%20Veri%20Talebi">exaque2@gmail.com</a> adresi üzerinden bize ulaşabilirsiniz.</p>
-        </section>
-      </div>
-
-      <!-- English Account & Data Deletion -->
-      <div data-language="en" lang="en" hidden>
-        <h1>Account & Data Deletion Guide</h1>
-        <p class="updated">Last updated: September 12, 2026</p>
-        <p class="notice-banner">In compliance with Google Play Data Safety policies, the following explains how data is handled and erased for <strong>Math Meadow</strong>.</p>
-
-        <section>
-          <h2>1. No Remote User Accounts</h2>
-          <p>Math Meadow does not feature an account registration or cloud sign-in system. No user credentials, email addresses, phone numbers, or profiles are ever collected. Consequently, there are <strong>no online accounts or remote database records</strong> stored on our servers to be deleted.</p>
-        </section>
-
-        <section>
-          <h2>2. How to Erase All Local Data from Your Device</h2>
-          <p>Level progress, math exercise history, earned flowers, and audio preferences reside exclusively within your device's local application sandbox. You have full autonomous control to erase this data at any time:</p>
-
-          <h3>Method A: Clear Storage via Android Settings</h3>
-          <ol style="padding-inline-start:1.4em;margin-bottom:16px;line-height:1.7">
-            <li>Open your device <strong>Settings</strong>.</li>
-            <li>Navigate to <strong>Apps</strong> or <strong>Application Manager</strong>.</li>
-            <li>Select <strong>Math Meadow</strong> from the app list.</li>
-            <li>Tap <strong>Storage & Cache</strong>.</li>
-            <li>Tap <strong>Clear Storage</strong> (or <strong>Clear Data</strong>) and confirm.</li>
-          </ol>
-          <p>This immediately and permanently erases all on-device application records.</p>
-
-          <h3>Method B: Uninstall the Application</h3>
-          <p>Uninstalling Math Meadow prompts the operating system to automatically delete the application sandbox and all associated local files immediately.</p>
-        </section>
-
-        <section>
-          <h2>3. Questions & Support Inquiries</h2>
-          <p>Because no personal data is transferred or hosted on remote cloud infrastructure, no manual deletion ticket is required. For further validation or questions, contact: <a href="mailto:exaque2@gmail.com?subject=Math%20Meadow%20Data%20Request">exaque2@gmail.com</a>.</p>
-        </section>
-      </div>
-    </article>
-  </main>
-
-  <footer class="shell">
-    <p>© 2026 CodExa · Math Meadow</p>
-    <p>
-      <a href="../index.html" data-i18n="footer_portal"><span data-language="tr" lang="tr">← CodExa Portal</span><span data-language="en" lang="en">← CodExa Portal</span></a> · 
-      <a href="../products.html" data-i18n="footer_all_products"><span data-language="tr" lang="tr">Tüm ürünler</span><span data-language="en" lang="en">All products</span></a> · 
-      <a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a>
-    </p>
-  </footer>
-
-  <script src="math-meadow-i18n.js"></script>
-  <script src="../i18n.js?v=20260912"></script>
-  <script src="language.js"></script>
+<body class=plain>
+<a class="skip" href="#main"><span data-u="en">Skip to content</span><span data-u="tr" lang="tr">İçeriğe geç</span></a>
+<div class="enter c-green" aria-hidden="true"></div><div class="rods" aria-hidden="true"></div>
+<header class="top c-green"><div class="w"><a class="logo" href="../index.html"><svg viewBox="0 0 33 33" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="#ff85b8"/><path d="M24 1l8 14H16z" fill="#2b46f2"/><circle cx="8" cy="25" r="7" fill="#2ad196"/><rect x="17" y="18" width="15" height="14" rx="7" fill="#1b1440"/></svg>CodExa</a><nav aria-label="Main"><a href="../products.html"><span data-u="en">Apps</span><span data-u="tr" lang="tr">Uygulamalar</span></a><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></nav><div class="lang"><button type="button" value="en" aria-pressed="true" aria-label="English">EN</button><button type="button" value="tr" aria-pressed="false" aria-label="Türkçe">TR</button></div></div></header>
+<main id="main">
+<div class="w crumb"><a href="index.html">Math Meadow</a></div><div class="w legal"><aside aria-label="Pages"><ul><li><a href="privacy.html"><span data-u="en">Privacy</span><span data-u="tr" lang="tr">Gizlilik</span></a></li><li><a href="terms.html"><span data-u="en">Terms</span><span data-u="tr" lang="tr">Koşullar</span></a></li><li><a href="support.html"><span data-u="en">Support</span><span data-u="tr" lang="tr">Destek</span></a></li><li><a href="delete-account.html" aria-current=page><span data-u="en">Delete account or data</span><span data-u="tr" lang="tr">Hesap veya veri silme</span></a></li></ul></aside><div><article class="doc" data-d="en" lang="en"><h1>Account &amp; Data Deletion Guide</h1>
+<p>Math Meadow (codexa.math_meadow)</p>
+<p>Last updated: September 12, 2026</p>
+<p>In compliance with Google Play Data Safety policies, the following explains how data is handled and erased for <strong>Math Meadow</strong>.</p>
+<h2>1. No Remote User Accounts</h2>
+<p>Math Meadow does not feature an account registration or cloud sign-in system. No user credentials, email addresses, phone numbers, or profiles are ever collected. Consequently, there are <strong>no online accounts or remote database records</strong> stored on our servers to be deleted.</p>
+<h2>2. How to Erase All Local Data from Your Device</h2>
+<p>Level progress, math exercise history, earned flowers, and audio preferences reside exclusively within your device's local application sandbox. You have full autonomous control to erase this data at any time:</p>
+<h3>Method A: Clear Storage via Android Settings</h3>
+<ol><li>Open your device <strong>Settings</strong>.</li><li>Navigate to <strong>Apps</strong> or <strong>Application Manager</strong>.</li><li>Select <strong>Math Meadow</strong> from the app list.</li><li>Tap <strong>Storage &amp; Cache</strong>.</li><li>Tap <strong>Clear Storage</strong> (or <strong>Clear Data</strong>) and confirm.</li></ol>
+<p>This immediately and permanently erases all on-device application records.</p>
+<h3>Method B: Uninstall the Application</h3>
+<p>Uninstalling Math Meadow prompts the operating system to automatically delete the application sandbox and all associated local files immediately.</p>
+<h2>3. Questions &amp; Support Inquiries</h2>
+<p>Because no personal data is transferred or hosted on remote cloud infrastructure, no manual deletion ticket is required. For further validation or questions, contact: <a href="mailto:exaque2@gmail.com?subject=Math%20Meadow%20Data%20Request">exaque2@gmail.com</a>.</p></article><article class="doc" data-d="tr" lang="tr" hidden><h1>Hesap ve Veri Silme Rehberi</h1>
+<p>Math Meadow (codexa.math_meadow)</p>
+<p>Son güncelleme: 12 Eylül 2026</p>
+<p>Google Play Veri Güvenliği (Data Safety) standartları uyarınca, <strong>Math Meadow</strong> uygulamasının veri saklama ve silme prosedürleri aşağıda şeffafça açıklanmıştır.</p>
+<h2>1. Kullanıcı Hesabı Bulunmamaktadır</h2>
+<p>Math Meadow, kayıt ve giriş gerektirmeyen (hesapsız) bir mimari ile geliştirilmiştir. Kullanıcılardan e-posta, şifre, telefon numarası veya profil bilgisi istenmez. Bu nedenle, sunucularımızda saklanan veya silinmesi gereken herhangi bir kullanıcı hesabı veya kimlik kaydı <strong>bulunmamaktadır</strong>.</p>
+<h2>2. Yerel Verileri Cihazdan Tamamen Silme Adımları</h2>
+<p>Çocuğunuzun çözdüğü matematik alıştırmaları, seviye kilitleri, yıldızları ve bahçe çiçekleri yalnızca Android cihazınızın yerel depolama alanında saklanır. Bu verileri tamamen temizlemek için aşağıdaki adımları izleyebilirsiniz:</p>
+<h3>Yöntem A: Android Ayarları Üzerinden Verileri Temizleme</h3>
+<ol><li>Cihazınızın <strong>Ayarlar (Settings)</strong> menüsünü açın.</li><li><strong>Uygulamalar (Apps)</strong> veya <strong>Uygulama Yöneticisi</strong> bölümüne gidin.</li><li>Listeden <strong>Math Meadow</strong> uygulamasını seçin.</li><li><strong>Depolama ve Önbellek (Storage &amp; Cache)</strong> seçeneğine dokunun.</li><li><strong>Verileri Temizle (Clear Data / Clear Storage)</strong> butonuna dokunarak onaylayın.</li></ol>
+<p>Bu işlem sonucunda cihazdaki tüm ilerleme anında ve kalıcı olarak sıfırlanır.</p>
+<h3>Yöntem B: Uygulamayı Cihazdan Kaldırma</h3>
+<p>Uygulamayı cihazınızdan sildiğinizde (uninstall), işletim sistemi uygulamaya ait tüm yerel verileri, kayıtları ve tercihleri otomatik olarak cihazdan tamamen siler.</p>
+<h2>3. Sunucu Düzeyinde Veri Talepleri</h2>
+<p>CodExa sunucularında hiçbir kişisel veri tutulmadığından, tarafımızdan silinecek bir veri tabanı kaydı yoktur. Buna rağmen herhangi bir sorunuz olursa <a href="mailto:exaque2@gmail.com?subject=Math%20Meadow%20Veri%20Talebi">exaque2@gmail.com</a> adresi üzerinden bize ulaşabilirsiniz.</p></article></div></div>
+</main>
+<footer class="foot c-cobalt"><div class="w"><div><h2>CodExa</h2><p><span data-u="en">Math, logic and classroom apps, made in Türkiye.</span><span data-u="tr" lang="tr">Matematik, mantık ve sınıf uygulamaları. Türkiye’de yapılıyor.</span></p><p><a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a></p></div>
+<div><h3><span data-u="en">Explore</span><span data-u="tr" lang="tr">Keşfet</span></h3><ul><li><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></li><li><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a></li><li><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></li></ul></div>
+<div><h3><span data-u="en">Help and privacy</span><span data-u="tr" lang="tr">Destek ve gizlilik</span></h3><ul><li><a href="../support.html"><span data-u="en">Support by app</span><span data-u="tr" lang="tr">Uygulamaya göre destek</span></a></li><li><a href="../privacy_policy.html"><span data-u="en">General privacy policy</span><span data-u="tr" lang="tr">Genel gizlilik politikası</span></a></li></ul></div></div></footer>
+<script src="../assets/v2/site.js?v=3.0.6"></script>
 </body>
 </html>

@@ -3,3 +3,4 @@
 .tmp.driveupload/
 github-recovery-codes.txt
 *recovery-codes*.txt
+__pycache__/

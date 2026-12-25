@@ -1,0 +1,7 @@
+{
+ "path": "compoundia/support.html",
+ "docs": {
+  "en": "<h1>How can we help?</h1>\n<p>For bug reports, scenario feedback, or device support, contact exaque2@gmail.com. All scenarios and math engines work offline.</p>\n<h2>Does Compoundia work offline?</h2>\n<p>Yes. All campaign scenarios, 2d6 probability calculations, 3×3 Matrix Bingo, and the Compound Interest Lab run fully offline.</p>\n<h2>How do I trigger Matrix Bingo?</h2>\n<p>Unlock financial milestones on the 3×3 magic square (such as owning sums 5, 7, and 9 or reaching E[R] ≥ $220). Every completed row, column, or diagonal pays an instant compounding dividend.</p>",
+  "tr": "<h1>Nasıl yardımcı olabiliriz?</h1>\n<p>Hata bildirimi ve destek için exaque2@gmail.com adresine yazabilirsiniz. Tüm senaryolar çevrimdışı çalışır.</p>\n<h2>İnternet bağlantısı gerekiyor mu?</h2>\n<p>Hayır. Tüm kampanya senaryoları, 2d6 olasılık hesaplamaları, 3×3 Matris Bingo ve Bileşik Faiz Laboratuvarı çevrimdışı çalışır.</p>\n<h2>Matris Bingo nasıl tamamlanır?</h2>\n<p>3×3 sihirli karedeki finansal hedefleri (ör. 5-7-9 toplam varlıkları, Kasa ≥ $1.5k, E[R] ≥ $220) açarak yatay, dikey veya çapraz bir çizgiyi tamamladığınızda anında çizgi temettüsü kazanırsınız.</p>"
+ }
+}

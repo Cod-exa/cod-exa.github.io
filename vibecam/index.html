@@ -1,125 +1,27 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" data-ui="en" data-title-en="CurveSight | CodExa" data-title-tr="CurveSight | CodExa">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07070c">
-  <meta name="description" content="CurveSight kamerayı bir matematik ölçüm laboratuvarına dönüştürür: eğri uydurma, ayna ve dönme simetrisi, fraktal boyut, altın oran ve 17 gerçek dünya görevi.">
-  <title>CurveSight: Eğri ve Simetri — CurveSight — CodExa</title>
-  <link rel="canonical" href="https://cod-exa.github.io/vibecam/index.html">
-  <link rel="icon" href="assets/app-icon-192.png">
-  <link rel="apple-touch-icon" href="assets/app-icon-192.png">
-
-  <meta property="og:title" content="CurveSight: Math in Photos — CodExa">
-  <meta property="og:description" content="Point your camera at a bridge, a fountain or a flower and measure the math inside it: curve fitting, symmetry, fractal dimension, ratios and angles.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cod-exa.github.io/vibecam/index.html">
-  <meta property="og:image" content="https://cod-exa.github.io/vibecam/assets/shots/en_01.jpg">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="../brand-system.css">
-  <link rel="stylesheet" href="site.css?v=20261008-1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CurveSight | CodExa</title><meta name="description" content="Photograph a fountain and get the equation of its curve. A hanging cable, a water jet and a spiral shell each follow a different rule. Mark points on a photo and see…">
+<link rel="canonical" href="https://cod-exa.github.io/vibecam/"><link rel="icon" href="../assets/v2/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="CurveSight | CodExa"><meta property="og:description" content="Photograph a fountain and get the equation of its curve. A hanging cable, a water jet and a spiral shell each follow a different rule. Mark points on a photo and see…"><meta property="og:type" content="website"><meta property="og:url" content="https://cod-exa.github.io/vibecam/"><meta property="og:image" content="https://cod-exa.github.io/assets/v2/share.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffce1f">
+<link rel="preload" href="../assets/v2/type/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v2/live.css?v=3.0.6"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "CurveSight", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "description": "Photograph a fountain and get the equation of its curve.", "url": "https://cod-exa.github.io/vibecam/", "author": {"@type": "Organization", "name": "CodExa"}}</script>
 </head>
-<body data-title-tr="CurveSight: Eğri ve Simetri" data-title-en="CurveSight: Math in Photos" data-desc-tr="CurveSight kamerayı bir matematik ölçüm laboratuvarına dönüştürür: eğri uydurma, ayna ve dönme simetrisi, fraktal boyut, altın oran ve 17 gerçek dünya görevi." data-desc-en="CurveSight turns your camera into a math measuring lab: curve fitting, mirror and rotational symmetry, fractal dimension, golden ratio and 17 real-world missions.">
-
-  <!-- Ambient Glow Orbs -->
-  <div class="bg-glow-orb orb-cyan"></div>
-  <div class="bg-glow-orb orb-pink"></div>
-
-  <!-- Header -->
-  <header class="vc-header">
-    <div class="shell vc-header-inner">
-      <a class="vc-brand" href="index.html">
-        <img src="assets/app-icon-192.png" alt="CurveSight Logo" class="vc-brand-icon" width="38" height="38">
-        <span>CurveSight</span>
-        <span class="vc-badge-live">STEM LAB</span>
-      </a>
-      <div class="vc-header-right">
-        <div class="lang-switch" aria-label="Language selector">
-          <button type="button" class="lang-btn active" data-lang="tr">TR</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Sub Navigation -->
-  <div class="shell">
-    <nav class="vc-subnav" aria-label="CurveSight Menü">
-      <a href="index.html" aria-current="page">
-        <span data-language="tr">Ana Sayfa</span><span data-language="en">Home</span>
-      </a>
-      <a href="privacy.html">
-        <span data-language="tr">Gizlilik</span><span data-language="en">Privacy</span>
-      </a>
-      <a href="terms.html">
-        <span data-language="tr">Kullanım Koşulları</span><span data-language="en">Terms</span>
-      </a>
-      <a href="support.html">
-        <span data-language="tr">Destek & SSS</span><span data-language="en">Support & FAQ</span>
-      </a>
-      <a href="delete-account.html">
-        <span data-language="tr">Veri Silme</span><span data-language="en">Data Deletion</span>
-      </a>
-    </nav>
-  </div>
-
-  <main id="main" class="shell document">
-    <div data-language="tr" lang="tr">
-      <div class="vc-eyebrow">iPhone ve iPad • Tamamen cihazda • Hesap yok</div>
-      <h1>Fotoğraftaki matematiği ölç.</h1>
-      <p class="lead">CurveSight kamerayı bir ölçüm laboratuvarına dönüştürür: bir köprü kablosunu, fıskiye suyunu, çiçeği ya da eğrelti otunu çek, işaretle ve arkasındaki denklemi al.</p>
-      <ul>
-        <li><strong>6 ölçüm aleti:</strong> Eğri uydurma (doğru, parabol, çember, üstel, zincir eğrisi), ayna simetrisi, n katlı dönme simetrisi, kutu sayma fraktal boyutu, oran (φ, √2) ve açı.</li>
-        <li><strong>17 gerçek dünya görevi</strong>, 10 cep anlatımı ve paylaşılabilir matematik kartlarıyla saha defteri.</li>
-        <li><strong>Gizlilik esaslı:</strong> Tüm analiz cihazında çalışır; hesap yok, yükleme yok.</li>
-      </ul>
-      <p><a class="vc-cta" href="https://apps.apple.com/app/id6824065790">App Store'da indir</a></p>
-      <div class="vc-shots"><img src="assets/shots/tr_01.jpg" alt="CurveSight screenshot 1" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/tr_02.jpg" alt="CurveSight screenshot 2" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/tr_03.jpg" alt="CurveSight screenshot 3" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/tr_04.jpg" alt="CurveSight screenshot 4" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/tr_05.jpg" alt="CurveSight screenshot 5" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/tr_06.jpg" alt="CurveSight screenshot 6" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"></div>
-    </div>
-    <div data-language="en" lang="en">
-      <div class="vc-eyebrow">iPhone &amp; iPad • Fully on-device • No account</div>
-      <h1>Measure the math hiding in photos.</h1>
-      <p class="lead">CurveSight turns your camera into a measuring lab: photograph a bridge cable, a fountain jet, a flower or a fern, mark it, and get the equation behind it.</p>
-      <ul>
-        <li><strong>6 measuring instruments:</strong> Curve fitting (line, parabola, circle, exponential, catenary), mirror symmetry, n-fold rotational symmetry, box-counting fractal dimension, ratio (φ, √2) and angle.</li>
-        <li><strong>17 real-world missions</strong>, 10 pocket explainers, and a field notebook with shareable math cards.</li>
-        <li><strong>Private by design:</strong> Every measurement runs on your device; no account, no uploads.</li>
-      </ul>
-      <p><a class="vc-cta" href="https://apps.apple.com/app/id6824065790">Download on the App Store</a></p>
-      <div class="vc-shots"><img src="assets/shots/en_01.jpg" alt="CurveSight screenshot 1" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/en_02.jpg" alt="CurveSight screenshot 2" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/en_03.jpg" alt="CurveSight screenshot 3" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/en_04.jpg" alt="CurveSight screenshot 4" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/en_05.jpg" alt="CurveSight screenshot 5" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"><img src="assets/shots/en_06.jpg" alt="CurveSight screenshot 6" loading="lazy" style="height:420px;width:auto;border-radius:18px;margin:6px;"></div>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer class="vc-footer">
-    <div class="shell vc-footer-inner">
-      <div>
-        <strong>CurveSight</strong> by <a href="../index.html" style="color:#fff;text-decoration:none;">CodExa</a> — Designed for Education &amp; STEM Discovery.
-      </div>
-      <div class="vc-footer-links">
-        <a href="privacy.html"><span data-language="tr">Gizlilik</span><span data-language="en">Privacy</span></a>
-        <a href="terms.html"><span data-language="tr">Koşullar</span><span data-language="en">Terms</span></a>
-        <a href="support.html"><span data-language="tr">Destek</span><span data-language="en">Support</span></a>
-        <a href="delete-account.html"><span data-language="tr">Veri Silme</span><span data-language="en">Data Deletion</span></a>
-        <a href="../products.html"><span data-language="tr">Tüm Ürünler</span><span data-language="en">All Products</span></a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="language.js"></script>
-  <script src="../brand-shell.js"></script>
-  <script>
-    document.querySelectorAll('.faq-question').forEach(q => {
-      q.addEventListener('click', () => {
-        q.parentElement.classList.toggle('open');
-      });
-    });
-  </script>
+<body>
+<a class="skip" href="#main"><span data-u="en">Skip to content</span><span data-u="tr" lang="tr">İçeriğe geç</span></a>
+<div class="enter c-green" aria-hidden="true"></div><div class="rods" aria-hidden="true"></div>
+<header class="top c-green"><div class="w"><a class="logo" href="../index.html"><svg viewBox="0 0 33 33" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="#ff85b8"/><path d="M24 1l8 14H16z" fill="#2b46f2"/><circle cx="8" cy="25" r="7" fill="#2ad196"/><rect x="17" y="18" width="15" height="14" rx="7" fill="#1b1440"/></svg>CodExa</a><nav aria-label="Main"><a href="../products.html"><span data-u="en">Apps</span><span data-u="tr" lang="tr">Uygulamalar</span></a><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></nav><div class="lang"><button type="button" value="en" aria-pressed="true" aria-label="English">EN</button><button type="button" value="tr" aria-pressed="false" aria-label="Türkçe">TR</button></div></div></header>
+<main id="main">
+<div class="c-green"><div class="w crumb"><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></div>
+<section class="w ahead"><div><img class="ic" src="assets/app-icon-192.png" alt="" width="76" height="76"><h1>CurveSight</h1><p class="sub"><span data-u="en">Photograph a fountain and get the equation of its curve.</span><span data-u="tr" lang="tr">Bir fıskiyenin fotoğrafını çek, eğrisinin denklemini al.</span></p><div class="row"><a class="btn" href="https://apps.apple.com/app/id6824065790" rel="noopener">App Store</a></div></div><div><button class="touch" type="button" aria-label="Play the figure: Curve fitting"><svg class="fig" viewBox="0 0 640 392" role="img" aria-label="A hanging cable with five measured points on its curve" data-fig="cable"><line x1="80.0" y1="206.3" x2="80.0" y2="372.0"/><line x1="110.0" y1="238.8" x2="110.0" y2="372.0"/><line x1="140.0" y1="265.2" x2="140.0" y2="372.0"/><line x1="170.0" y1="286.2" x2="170.0" y2="372.0"/><line x1="200.0" y1="302.6" x2="200.0" y2="372.0"/><line x1="230.0" y1="314.9" x2="230.0" y2="372.0"/><line x1="260.0" y1="323.4" x2="260.0" y2="372.0"/><line x1="290.0" y1="328.4" x2="290.0" y2="372.0"/><line x1="320.0" y1="330.0" x2="320.0" y2="372.0"/><line x1="350.0" y1="328.4" x2="350.0" y2="372.0"/><line x1="380.0" y1="323.4" x2="380.0" y2="372.0"/><line x1="410.0" y1="314.9" x2="410.0" y2="372.0"/><line x1="440.0" y1="302.6" x2="440.0" y2="372.0"/><line x1="470.0" y1="286.2" x2="470.0" y2="372.0"/><line x1="500.0" y1="265.2" x2="500.0" y2="372.0"/><line x1="530.0" y1="238.8" x2="530.0" y2="372.0"/><line x1="560.0" y1="206.3" x2="560.0" y2="372.0"/><line x1="20.0" y1="372.0" x2="620.0" y2="372.0"/><line x1="60.0" y1="154.7" x2="60.0" y2="372.0"/><line x1="580.0" y1="154.7" x2="580.0" y2="372.0"/><polyline class="hot" points="60,180.7 68,191.4 76,201.5 84,211.0 92,220.1 100,228.7 108,236.9 116,244.6 124,251.8 132,258.7 140,265.2 148,271.3 156,277.0 164,282.4 172,287.5 180,292.2 188,296.6 196,300.7 204,304.5 212,308.0 220,311.2 228,314.2 236,316.9 244,319.3 252,321.5 260,323.4 268,325.0 276,326.4 284,327.6 292,328.6 300,329.3 308,329.7 316,330.0 324,330.0 332,329.7 340,329.3 348,328.6 356,327.6 364,326.4 372,325.0 380,323.4 388,321.5 396,319.3 404,316.9 412,314.2 420,311.2 428,308.0 436,304.5 444,300.7 452,296.6 460,292.2 468,287.5 476,282.4 484,277.0 492,271.3 500,265.2 508,258.7 516,251.8 524,244.6 532,236.9 540,228.7 548,220.1 556,211.0 564,201.5 572,191.4 580,180.7"/><circle cx="110.0" cy="238.8" r="12" class="dot"/><circle cx="200.0" cy="302.6" r="12" class="dot"/><circle cx="320.0" cy="330.0" r="12" class="dot"/><circle cx="440.0" cy="302.6" r="12" class="dot"/><circle cx="530.0" cy="238.8" r="12" class="dot"/></svg></button><p style="margin-top:20px"><span class="fx "><i>y</i> = <i>a</i> cosh(<i>x</i>/<i>a</i>)</span></p></div></section></div>
+<section class="sec"><div class="w two"><h2 class="mid"><span data-u="en">Curve fitting</span><span data-u="tr" lang="tr">Eğri uydurma</span></h2><p class="state"><span data-u="en">A hanging cable, a water jet and a spiral shell each follow a different rule. Mark points on a photo and see which curve really fits.</span><span data-u="tr" lang="tr">Asılı bir kablo, su fıskiyesi ve sarmal bir kabuk farklı kurallara uyar. Fotoğrafta noktaları işaretle, hangi eğrinin gerçekten oturduğunu gör.</span></p></div></section><section class="w" style="padding-bottom:clamp(72px,9vw,144px)"><div class="shots" tabindex="0" role="region" aria-label="Screenshots"><img src="assets/shots/en_01.jpg" alt="CurveSight screenshot 1" loading="lazy"><img src="assets/shots/en_02.jpg" alt="CurveSight screenshot 2" loading="lazy"><img src="assets/shots/en_03.jpg" alt="CurveSight screenshot 3" loading="lazy"><img src="assets/shots/en_04.jpg" alt="CurveSight screenshot 4" loading="lazy"></div></section><section class="sec" style="padding-top:0"><div class="w two"><h2 class="mid"><span data-u="en">What you do</span><span data-u="tr" lang="tr">Ne yaparsın?</span></h2><ul class="do"><li class="c-yellow"><span data-u="en">Six instruments: curves, mirror and rotational symmetry, fractal dimension, ratio, angle</span><span data-u="tr" lang="tr">Altı araç: eğri, ayna ve dönme simetrisi, fraktal boyut, oran, açı</span></li><li class="c-sky"><span data-u="en">17 missions to find math outdoors</span><span data-u="tr" lang="tr">Dışarıda matematik aramak için 17 görev</span></li><li class="c-pink"><span data-u="en">Measurements run on your device, with no account</span><span data-u="tr" lang="tr">Ölçümler cihazında yapılır, hesap gerekmez</span></li></ul></div></section>
+<section class="sec"><div class="w"><h2 class="mid" style="margin-bottom:40px"><span data-u="en">Close to this idea</span><span data-u="tr" lang="tr">Bu fikre yakın olanlar</span></h2><div><article class="app c-cobalt" data-g="shape" data-t="robokinematics robokinematics build a robot. bolt on too much and it tips over. robotunu kur. fazla yüklersen devrilir. center of mass kütle merkezi"><img class="ic" src="../robokinematics/assets/app-icon-192.png" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../robokinematics/index.html">RoboKinematics</a></h3><p class="id"><span data-u="en">Center of mass</span><span data-u="tr" lang="tr">Kütle merkezi</span></p></div><p class="d"><span data-u="en">Build a robot. Bolt on too much and it tips over.</span><span data-u="tr" lang="tr">Robotunu kur. Fazla yüklersen devrilir.</span></p><div class="st"><a href="https://apps.apple.com/app/id6829465441" rel="noopener" aria-label="RoboKinematics, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.codexa.robokinematics" rel="noopener" aria-label="RoboKinematics, Google Play">Google Play</a></div></article><article class="app c-yellow" data-g="shape" data-t="stacking balance stacking balance stack uneven blocks without losing the tower. farklı ağırlıktaki blokları kuleyi yıkmadan üst üste koy. balance denge"><img class="ic" src="../stackingbalance/assets/app-icon.png" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../stackingbalance/index.html">Stacking Balance</a></h3><p class="id"><span data-u="en">Balance</span><span data-u="tr" lang="tr">Denge</span></p></div><p class="d"><span data-u="en">Stack uneven blocks without losing the tower.</span><span data-u="tr" lang="tr">Farklı ağırlıktaki blokları kuleyi yıkmadan üst üste koy.</span></p><div class="st"><a href="https://play.google.com/store/apps/details?id=com.codexa.stackingbalance" rel="noopener" aria-label="Stacking Balance, Google Play">Google Play</a></div></article><article class="app c-violet" data-g="patterns shape" data-t="vibecam vibecam a camera that repaints the world with equations. dünyayı denklemlerle yeniden boyayan bir kamera. patterns from equations denklemlerden doğan desenler"><img class="ic" src="../vibecam-android/assets/app-icon.jpg" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../vibecam-android/index.html">VibeCam</a></h3><p class="id"><span data-u="en">Patterns from equations</span><span data-u="tr" lang="tr">Denklemlerden doğan desenler</span></p></div><p class="d"><span data-u="en">A camera that repaints the world with equations.</span><span data-u="tr" lang="tr">Dünyayı denklemlerle yeniden boyayan bir kamera.</span></p><div class="st"><a href="https://play.google.com/store/apps/details?id=com.matemania.vibecam" rel="noopener" aria-label="VibeCam, Google Play">Google Play</a></div></article></div>
+<p class="links" style="margin-top:48px"><a href="privacy.html"><span data-u="en">Privacy</span><span data-u="tr" lang="tr">Gizlilik</span></a><a href="terms.html"><span data-u="en">Terms</span><span data-u="tr" lang="tr">Koşullar</span></a><a href="support.html"><span data-u="en">Support</span><span data-u="tr" lang="tr">Destek</span></a><a href="delete-account.html"><span data-u="en">Delete account or data</span><span data-u="tr" lang="tr">Hesap veya veri silme</span></a></p></div></section>
+</main>
+<footer class="foot c-cobalt"><div class="w"><div><h2>CodExa</h2><p><span data-u="en">Math, logic and classroom apps, made in Türkiye.</span><span data-u="tr" lang="tr">Matematik, mantık ve sınıf uygulamaları. Türkiye’de yapılıyor.</span></p><p><a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a></p></div>
+<div><h3><span data-u="en">Explore</span><span data-u="tr" lang="tr">Keşfet</span></h3><ul><li><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></li><li><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a></li><li><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></li></ul></div>
+<div><h3><span data-u="en">Help and privacy</span><span data-u="tr" lang="tr">Destek ve gizlilik</span></h3><ul><li><a href="../support.html"><span data-u="en">Support by app</span><span data-u="tr" lang="tr">Uygulamaya göre destek</span></a></li><li><a href="../privacy_policy.html"><span data-u="en">General privacy policy</span><span data-u="tr" lang="tr">Genel gizlilik politikası</span></a></li></ul></div></div></footer>
+<script src="../assets/v2/site.js?v=3.0.6"></script>
 </body>
 </html>

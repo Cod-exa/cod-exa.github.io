@@ -1,0 +1,8 @@
+{
+ "path": "mangala/support.html",
+ "docs": {
+  "en": "<h1>Support &amp; Help</h1>\n<h2>How can we help?</h2>\n<p>Contact us about technical issues, feedback, or privacy and data requests related to this app.</p>\n<h2>Contact</h2>\n<p>Email our support team at <a href=\"mailto:exaque2@gmail.com\">exaque2@gmail.com</a>.</p>",
+  "tr": "<h1>Destek ve Yardım</h1>\n<h2>Nasıl yardımcı olabiliriz?</h2>\n<p>Mangala Oyunu ile ilgili teknik sorun, geri bildirim veya veri talebinizi bize iletebilirsiniz.</p>\n<h2>Sık Sorulan Sorular</h2>\n<h3>İlerlemem nerede saklanır?</h3>\n<p>Oyun ilerlemesi cihazınızda yerel olarak saklanır. Uygulama verilerini temizlemek ilerlemeyi silebilir.</p>\n<h3>Bir hata nasıl bildirilir?</h3>\n<p>Cihaz modelinizi, Android sürümünüzü ve sorunu yeniden oluşturma adımlarını e-postanıza ekleyin.</p>\n<h2>İletişim</h2>\n<p><a href=\"mailto:exaque2@gmail.com\">exaque2@gmail.com</a></p>",
+  "de": "<h1>Support &amp; Hilfe</h1>\n<h2>Wie können wir helfen?</h2>\n<p>Kontaktieren Sie uns bei technischen Problemen, Feedback sowie Datenschutz- oder Datenanfragen zu dieser App.</p>\n<h2>Kontakt</h2>\n<p>Unser Support-Team erreichen Sie unter <a href=\"mailto:exaque2@gmail.com\">exaque2@gmail.com</a>.</p>"
+ }
+}

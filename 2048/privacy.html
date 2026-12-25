@@ -1,210 +1,63 @@
-<!DOCTYPE html>
-<html lang="tr">
+<!doctype html>
+<html lang="en" data-ui="en" data-title-en="Privacy: 2048 | CodExa" data-title-tr="Gizlilik: 2048 | CodExa">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>2048 Privacy Policy · Android & iOS</title>
-  <style>
-
-
-    :root {
-      --cyan: #00FFFF;
-      --cyan-light: #22D3EE;
-      --dark: #0F172A;
-      --dark2: #1E293B;
-      --dark3: #334155;
-      --text: #CBD5E1;
-      --text-muted: #94A3B8;
-      --border: rgba(0, 255, 255, 0.15);
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-
-    body {
-      background: var(--dark);
-      color: var(--text);
-      font-family: 'Inter', sans-serif;
-      font-size: 16px;
-      line-height: 1.8;
-      min-height: 100vh;
-    }
-
-    /* Background pattern */
-    body::before {
-      content: '';
-      position: fixed;
-      inset: 0;
-      background-image:
-        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 255, 255, 0.08) 0%, transparent 70%),
-        repeating-linear-gradient(
-          45deg,
-          transparent,
-          transparent 40px,
-          rgba(0, 255, 255, 0.02) 40px,
-          rgba(0, 255, 255, 0.02) 41px
-        );
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 60px 28px 100px;
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Header */
-    header {
-      text-align: center;
-      margin-bottom: 64px;
-      padding-bottom: 48px;
-      border-bottom: 1px solid var(--border);
-      position: relative;
-    }
-
-    .logo-wrap {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 72px;
-      height: 72px;
-      border-radius: 18px;
-      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
-      border: 1px solid rgba(0, 255, 255, 0.3);
-      margin-bottom: 24px;
-      box-shadow: 0 0 32px rgba(0, 255, 255, 0.1), inset 0 1px 0 rgba(0, 255, 255, 0.1);
-    }
-
-    .logo-wrap svg { width: 40px; height: 40px; }
-
-    h1 {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(26px, 5vw, 36px);
-      font-weight: 700;
-      color: var(--cyan-light);
-      letter-spacing: 0.04em;
-      margin-bottom: 10px;
-    }
-
-    .subtitle {
-      font-size: 14px;
-      color: var(--text-muted);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      font-weight: 300;
-    }
-
-    .updated {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 6px 18px;
-      border: 1px solid var(--border);
-      border-radius: 100px;
-      font-size: 13px;
-      color: var(--text-muted);
-      background: rgba(0, 255, 255, 0.04);
-      letter-spacing: 0.06em;
-    }
-
-    /* Sections */
-    section {
-      margin-bottom: 52px;
-    }
-
-    h2 {
-      font-family: 'Cinzel', serif;
-      font-size: 16px;
-      font-weight: 600;
-      color: var(--cyan-light);
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    p {
-      margin-bottom: 24px;
-      text-align: justify;
-    }
-
-    ul {
-      margin: 0 0 24px 24px;
-    }
-
-    li {
-      margin-bottom: 12px;
-    }
-
-    a {
-      color: var(--cyan-light);
-      text-decoration: none;
-      border-bottom: 1px dashed rgba(34, 211, 238, 0.4);
-      transition: all 0.2s ease;
-    }
-
-    a:hover {
-      color: #fff;
-      border-bottom-color: #fff;
-    }
-
-    .back-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--cyan-light);
-      font-family: 'Cinzel', serif;
-      font-size: 14px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      text-decoration: none;
-      margin-bottom: 40px;
-      transition: all 0.2s ease;
-    }
-
-    .back-btn:hover {
-      color: #fff;
-      transform: translateX(-4px);
-    }
-
-    footer {
-      text-align: center;
-      padding-top: 40px;
-      border-top: 1px solid var(--border);
-      font-size: 14px;
-      color: var(--text-muted);
-    }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy: 2048 | CodExa</title><meta name="description" content="Privacy information for 2048.">
+<link rel="canonical" href="https://cod-exa.github.io/2048/privacy.html"><link rel="icon" href="../assets/v2/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Privacy: 2048 | CodExa"><meta property="og:description" content="Privacy information for 2048."><meta property="og:type" content="website"><meta property="og:url" content="https://cod-exa.github.io/2048/privacy.html"><meta property="og:image" content="https://cod-exa.github.io/assets/v2/share.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffce1f">
+<link rel="preload" href="../assets/v2/type/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v2/live.css?v=3.0.6">
 </head>
-<body><div class="container">
-<nav aria-label="Navigation"><a href="index.html">2048</a> · <a href="terms.html">Terms / Koşullar</a> · <a href="support.html">Support / Destek</a> · <a href="#en">English</a> · <a href="#tr">Türkçe</a></nav>
-<header><h1>2048 Privacy Policy</h1><p class="subtitle">Android · Google Play &amp; iOS · Apple App Store</p><p class="updated">Updated / Güncelleme: 26 September / Eylül 2026</p></header>
-<main>
-<article id="en" lang="en">
-<h2>English</h2>
-<section><h2>1. Scope and developer</h2><p>This policy covers CodExa’s 2048 Android app (2048: Ultimate Edition / 2048 Ultimate) and iOS app (2048 - Number Merge Puzzle), identifier <code>com.codexa.game2048</code>. Features and data handling differ by platform and version as described below. Contact: <a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a>. This notice explains data practices; reading it or installing the app does not replace a consent or tracking-permission choice.</p></section>
-<section><h2>2. Game data and accounts</h2><ul><li><strong>Both platforms:</strong> game scores, preferences and saved game state are stored locally where supported. Current implementations do not provide Firestore cloud synchronization of game progress.</li><li><strong>Android:</strong> Firebase Authentication supports email/password, Google sign-in and anonymous guest access. Depending on your choice, Firebase processes an account identifier, email address, authentication credentials and Google profile information made available through sign-in. Guest access creates an anonymous authentication identifier. These services support authentication and account security; they do not mean game progress is stored in the cloud.</li><li><strong>iOS:</strong> no account registration, Google sign-in or Firebase Authentication is used. Playing does not require an account with us.</li></ul></section>
-<section><h2>3. Advertising and technical data</h2><p>Free play may include Google AdMob banner, interstitial and optional rewarded advertisements. Formats and rewards depend on the platform and version. Google’s advertising services may process IP addresses (including approximate location inferred from IP), device or advertising identifiers, ad impressions and interactions, app interactions, crash reports, performance and diagnostic information. Purposes include delivering and measuring ads, analytics, fraud prevention and service reliability. This also means an ad-free purchase does not retroactively delete data already processed.</p><p>On iOS versions with advertising, Google’s User Messaging Platform manages applicable consent flows. On eligible devices, Apple’s App Tracking Transparency prompt requests permission before access to IDFA for tracking. Declining tracking permission does not prevent play; IDFA is not provided in ad requests when permission is denied. Other advertising data can still be processed. Available ads and privacy messages depend on region, device settings, consent status and version.</p><p>Where offered, use the app’s Privacy options entry to revisit consent. Tracking permission can also be changed in iOS Settings → Privacy &amp; Security → Tracking. Android advertising controls are available in the device’s Google/Ads privacy settings; their location varies by Android version. Changing these settings does not necessarily remove all advertisements.</p></section>
-<section><h2>4. Purchases</h2><p>Android purchases are handled by Google Play Billing; iOS purchases and restores use Apple StoreKit and the App Store. The app processes product and transaction information needed to verify ownership and restore entitlements. We do not receive payment-card details. iOS 2048 Pro is an optional one-time purchase that removes ads and unlocks unlimited undo. When a valid Pro entitlement is detected at iOS launch, advertising is not started; purchasing Pro during a session prevents further ad display. Android benefits are those shown on its purchase screen. Storefront prices and purchase records are managed by the relevant store.</p></section>
-<section><h2>5. Providers and disclosure</h2><p>Data is processed by Google for advertising and Android authentication, and by Google or Apple for their respective purchases. If you email support, we receive your email address and the information you choose to send to respond to your request. Providers may process data outside your country under their policies and applicable safeguards. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads data disclosure</a> and <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p></section>
-<section id="delete-account"><h2>6. Retention, deletion and rights</h2><p>Local game data remains until it is reset, cleared or removed with the app; device backups may retain copies under your backup settings. Uninstalling does not itself delete an Android Firebase account or store purchase records.</p><p>To request deletion of an Android account or personal data held by us, email <a href="mailto:exaque2@gmail.com?subject=2048%20Account%20Deletion">exaque2@gmail.com</a> with subject “2048 Account Deletion”, your platform and account email or user identifier if available. Do not send passwords. We may ask for minimal information to verify ownership. Requests cover the authentication account and associated data under our control; third-party advertising data and store transaction records are governed by those providers’ retention and deletion processes. Information that must be retained for legal, security or transaction obligations may be kept for those purposes. iOS has no app account to delete.</p><p>You may also contact us to request access, correction or deletion, or to exercise applicable privacy rights. Consent can be withdrawn through the available controls; withdrawal does not undo prior lawful processing. You may contact your local data protection authority about a concern. Service data follows provider retention policies; we do not promise immediate deletion from every provider or backup.</p></section>
-<section><h2>7. Children, security and updates</h2><p>We do not ask children to provide personal information for support. A parent or guardian who believes a child has provided personal information can contact us for review and deletion assistance. Store age ratings describe content suitability and do not constitute parental consent to data processing. Authentication and payment services use their providers’ security measures; no service can guarantee absolute security. Material changes to data practices will be reflected on this page with an updated date and additional notice or consent where required.</p></section>
-</article>
-<hr>
-<article id="tr" lang="tr">
-<h2>Türkçe</h2>
-<section><h2>1. Kapsam ve geliştirici</h2><p>Bu politika, CodExa tarafından sunulan 2048 Android uygulamasını (2048: Ultimate Edition / 2048 Ultimate) ve iOS uygulamasını (2048 - Number Merge Puzzle) kapsar. Uygulama kimliği <code>com.codexa.game2048</code> şeklindedir. Özellikler ve veri işleme platforma ve sürüme göre aşağıda açıklanan şekilde değişir. İletişim: <a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a>. Bu metni okumak veya uygulamayı yüklemek, ayrıca gereken veri işleme ya da takip izninin yerine geçmez.</p></section>
-<section><h2>2. Oyun verileri ve hesaplar</h2><ul><li><strong>İki platform:</strong> desteklenen puanlar, tercihler ve oyun kayıtları cihazda saklanır. Mevcut uygulamalarda oyun ilerlemesini Firestore ile bulutta eşitleme bulunmaz.</li><li><strong>Android:</strong> Firebase Authentication ile e-posta/parola, Google hesabı ve anonim misafir girişi desteklenir. Seçilen yönteme göre hesap kimliği, e-posta, kimlik doğrulama bilgileri ve Google girişinin sağladığı profil bilgileri işlenir. Misafir girişi anonim bir hesap kimliği oluşturur. Bu hizmet hesap erişimi ve güvenliği içindir; oyun ilerlemesinin bulutta saklandığı anlamına gelmez.</li><li><strong>iOS:</strong> hesap oluşturma, Google ile giriş ve Firebase Authentication kullanılmaz. Oynamak için bizde hesap açmanız gerekmez.</li></ul></section>
-<section><h2>3. Reklamlar ve teknik veriler</h2><p>Ücretsiz oyunda Google AdMob banner, geçiş ve kullanıcının seçtiği ödüllü reklamlar bulunabilir. Biçimler ve ödüller platforma ve sürüme göre değişir. Google reklam hizmetleri IP adresi ve bundan tahmin edilen yaklaşık konum, cihaz/reklam tanımlayıcıları, reklam gösterimleri ve etkileşimleri, uygulama etkileşimleri, çökme, performans ve tanı verilerini işleyebilir. Amaçlar reklam sunma ve ölçme, analiz, kötüye kullanımı önleme ve hizmet güvenilirliğidir. Reklamsız satın alma geçmişte işlenmiş verileri kendiliğinden silmez.</p><p>Reklam içeren iOS sürümlerinde Google User Messaging Platform, uygulanabilir izin akışlarını yönetir. Uygun cihazlarda Apple Uygulama İzleme Şeffaflığı ekranı, takip amacıyla IDFA erişiminden önce izin ister. İzni reddetmek oynamayı engellemez; izin reddedildiğinde IDFA reklam isteklerine eklenmez. Diğer reklam verileri yine işlenebilir. Reklamlar ve gizlilik mesajları bölgeye, cihaz ayarlarına, izin durumuna ve sürüme bağlıdır.</p><p>Sunulduğu durumlarda uygulamadaki Gizlilik seçenekleri bölümünden tercihlerinizi değiştirebilirsiniz. iOS izleme izni Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden değiştirilebilir. Android reklam kontrolleri cihazın Google/Reklam gizliliği ayarlarındadır; konumu Android sürümüne göre değişir. Bu ayarlar tüm reklamları kaldırmayabilir.</p></section>
-<section><h2>4. Satın almalar</h2><p>Android satın almaları Google Play Billing; iOS satın alma ve geri yüklemeleri Apple StoreKit ve App Store üzerinden yürütülür. Uygulama, sahipliği doğrulamak ve hakları geri yüklemek için gerekli ürün/işlem bilgilerini işler. Kart bilgilerinizi almayız. iOS 2048 Pro reklamları kaldıran ve sınırsız geri alma sağlayan isteğe bağlı tek seferlik satın almadır. Açılışta geçerli Pro hakkı saptanırsa reklamlar başlatılmaz; oturum sırasında Pro satın alındığında sonraki reklam gösterimleri durur. Android hakları kendi satın alma ekranında belirtilir. Yerel fiyatlar ve satın alma kayıtları ilgili mağaza tarafından yönetilir.</p></section>
-<section><h2>5. Hizmet sağlayıcıları ve paylaşım</h2><p>Google, reklamları ve Android kimlik doğrulamasını; Google veya Apple kendi mağazalarındaki satın almaları işler. Destek için e-posta gönderirseniz yanıtlamak amacıyla adresinizi ve gönderdiğiniz bilgileri alırız. Sağlayıcılar, kendi politikaları ve geçerli güvenceler kapsamında ülkeniz dışında veri işleyebilir. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>, <a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgileri</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads veri açıklaması</a> ve <a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a>.</p></section>
-<section><h2>6. Saklama, silme ve haklarınız</h2><p>Yerel oyun verileri sıfırlanana, temizlenene veya uygulamayla kaldırılana kadar cihazda kalır; cihaz yedekleri ayarlarınıza göre kopya saklayabilir. Uygulamayı kaldırmak Android Firebase hesabını veya mağaza satın alma kayıtlarını otomatik olarak silmez.</p><p>Android hesabınızı ya da kontrolümüzdeki kişisel verilerinizi silmek için <a href="mailto:exaque2@gmail.com?subject=2048%20Hesap%20Silme">exaque2@gmail.com</a> adresine “2048 Hesap Silme” konusuyla platformunuzu ve varsa hesap e-postanızı veya kullanıcı kimliğinizi gönderin. Parola göndermeyin. Hesap sahipliğini doğrulamak için gerekli asgari bilgiyi isteyebiliriz. Talep, kimlik doğrulama hesabını ve kontrolümüzdeki ilişkili verileri kapsar; reklam sağlayıcısı verileri ve mağaza işlem kayıtları ilgili sağlayıcının saklama/silme süreçlerine tabidir. Yasal, güvenlik veya işlem yükümlülükleri için gerekli bilgiler bu amaçlarla tutulabilir. iOS’ta silinecek uygulama hesabı bulunmaz.</p><p>Erişim, düzeltme, silme veya geçerli gizlilik haklarınız için de bize ulaşabilirsiniz. İzinler sunulan kontrollerden geri çekilebilir; bu işlem önceki hukuka uygun işlemeyi geriye dönük kaldırmaz. Şikâyet için ilgili veri koruma kurumuna başvurabilirsiniz. Hizmet verileri sağlayıcıların saklama politikalarına tabidir; tüm sağlayıcı ve yedeklerden anında silme taahhüt etmiyoruz.</p></section>
-<section><h2>7. Çocuklar, güvenlik ve güncellemeler</h2><p>Çocuklardan destek amacıyla kişisel bilgi istemeyiz. Bir çocuğun kişisel bilgi paylaştığını düşünen ebeveyn veya veli, inceleme ve silme desteği için bize ulaşabilir. Mağaza yaş derecelendirmesi içerik uygunluğunu belirtir; veri işleme için veli izni yerine geçmez. Kimlik doğrulama ve ödeme hizmetleri sağlayıcılarının güvenlik önlemlerini kullanır; mutlak güvenlik garanti edilemez. Veri uygulamalarındaki önemli değişiklikler bu sayfada güncel tarihle açıklanır; gereken durumlarda ek bildirim veya izin sunulur.</p></section>
-</article>
-</main><footer>© 2026 CodExa · <a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a></footer>
-</div></body></html>
+<body class=plain>
+<a class="skip" href="#main"><span data-u="en">Skip to content</span><span data-u="tr" lang="tr">İçeriğe geç</span></a>
+<div class="enter c-orange" aria-hidden="true"></div><div class="rods" aria-hidden="true"></div>
+<header class="top c-orange"><div class="w"><a class="logo" href="../index.html"><svg viewBox="0 0 33 33" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="#ff85b8"/><path d="M24 1l8 14H16z" fill="#2b46f2"/><circle cx="8" cy="25" r="7" fill="#2ad196"/><rect x="17" y="18" width="15" height="14" rx="7" fill="#1b1440"/></svg>CodExa</a><nav aria-label="Main"><a href="../products.html"><span data-u="en">Apps</span><span data-u="tr" lang="tr">Uygulamalar</span></a><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></nav><div class="lang"><button type="button" value="en" aria-pressed="true" aria-label="English">EN</button><button type="button" value="tr" aria-pressed="false" aria-label="Türkçe">TR</button></div></div></header>
+<main id="main">
+<div class="w crumb"><a href="index.html">2048</a></div><div class="w legal"><aside aria-label="Pages"><ul><li><a href="privacy.html" aria-current=page><span data-u="en">Privacy</span><span data-u="tr" lang="tr">Gizlilik</span></a></li><li><a href="terms.html"><span data-u="en">Terms</span><span data-u="tr" lang="tr">Koşullar</span></a></li><li><a href="support.html"><span data-u="en">Support</span><span data-u="tr" lang="tr">Destek</span></a></li></ul></aside><div><article class="doc" data-d="en" lang="en"><h1>Privacy Policy</h1>
+<p>Android · Google Play &amp; iOS · Apple App Store</p>
+<p>Updated / Güncelleme: 26 September / Eylül 2026</p>
+<h2>1. Scope and developer</h2>
+<p>This policy covers CodExa’s 2048 Android app (2048: Ultimate Edition / 2048 Ultimate) and iOS app (2048 - Number Merge Puzzle), identifier <code>com.codexa.game2048</code>. Features and data handling differ by platform and version as described below. Contact: <a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a>. This notice explains data practices; reading it or installing the app does not replace a consent or tracking-permission choice.</p>
+<h2>2. Game data and accounts</h2>
+<ul><li><strong>Both platforms:</strong> game scores, preferences and saved game state are stored locally where supported. Current implementations do not provide Firestore cloud synchronization of game progress.</li><li><strong>Android:</strong> Firebase Authentication supports email/password, Google sign-in and anonymous guest access. Depending on your choice, Firebase processes an account identifier, email address, authentication credentials and Google profile information made available through sign-in. Guest access creates an anonymous authentication identifier. These services support authentication and account security; they do not mean game progress is stored in the cloud.</li><li><strong>iOS:</strong> no account registration, Google sign-in or Firebase Authentication is used. Playing does not require an account with us.</li></ul>
+<h2>3. Advertising and technical data</h2>
+<p>Free play may include Google AdMob banner, interstitial and optional rewarded advertisements. Formats and rewards depend on the platform and version. Google’s advertising services may process IP addresses (including approximate location inferred from IP), device or advertising identifiers, ad impressions and interactions, app interactions, crash reports, performance and diagnostic information. Purposes include delivering and measuring ads, analytics, fraud prevention and service reliability. This also means an ad-free purchase does not retroactively delete data already processed.</p>
+<p>On iOS versions with advertising, Google’s User Messaging Platform manages applicable consent flows. On eligible devices, Apple’s App Tracking Transparency prompt requests permission before access to IDFA for tracking. Declining tracking permission does not prevent play; IDFA is not provided in ad requests when permission is denied. Other advertising data can still be processed. Available ads and privacy messages depend on region, device settings, consent status and version.</p>
+<p>Where offered, use the app’s Privacy options entry to revisit consent. Tracking permission can also be changed in iOS Settings → Privacy &amp; Security → Tracking. Android advertising controls are available in the device’s Google/Ads privacy settings; their location varies by Android version. Changing these settings does not necessarily remove all advertisements.</p>
+<h2>4. Purchases</h2>
+<p>Android purchases are handled by Google Play Billing; iOS purchases and restores use Apple StoreKit and the App Store. The app processes product and transaction information needed to verify ownership and restore entitlements. We do not receive payment-card details. iOS 2048 Pro is an optional one-time purchase that removes ads and unlocks unlimited undo. When a valid Pro entitlement is detected at iOS launch, advertising is not started; purchasing Pro during a session prevents further ad display. Android benefits are those shown on its purchase screen. Storefront prices and purchase records are managed by the relevant store.</p>
+<h2>5. Providers and disclosure</h2>
+<p>Data is processed by Google for advertising and Android authentication, and by Google or Apple for their respective purchases. If you email support, we receive your email address and the information you choose to send to respond to your request. Providers may process data outside your country under their policies and applicable safeguards. See <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads data disclosure</a> and <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+<h2>6. Retention, deletion and rights</h2>
+<p>Local game data remains until it is reset, cleared or removed with the app; device backups may retain copies under your backup settings. Uninstalling does not itself delete an Android Firebase account or store purchase records.</p>
+<p>To request deletion of an Android account or personal data held by us, email <a href="mailto:exaque2@gmail.com?subject=2048%20Account%20Deletion">exaque2@gmail.com</a> with subject “2048 Account Deletion”, your platform and account email or user identifier if available. Do not send passwords. We may ask for minimal information to verify ownership. Requests cover the authentication account and associated data under our control; third-party advertising data and store transaction records are governed by those providers’ retention and deletion processes. Information that must be retained for legal, security or transaction obligations may be kept for those purposes. iOS has no app account to delete.</p>
+<p>You may also contact us to request access, correction or deletion, or to exercise applicable privacy rights. Consent can be withdrawn through the available controls; withdrawal does not undo prior lawful processing. You may contact your local data protection authority about a concern. Service data follows provider retention policies; we do not promise immediate deletion from every provider or backup.</p>
+<h2>7. Children, security and updates</h2>
+<p>We do not ask children to provide personal information for support. A parent or guardian who believes a child has provided personal information can contact us for review and deletion assistance. Store age ratings describe content suitability and do not constitute parental consent to data processing. Authentication and payment services use their providers’ security measures; no service can guarantee absolute security. Material changes to data practices will be reflected on this page with an updated date and additional notice or consent where required.</p></article><article class="doc" data-d="tr" lang="tr" hidden><h1>Gizlilik Politikası</h1>
+<p>Android · Google Play &amp; iOS · Apple App Store</p>
+<p>Updated / Güncelleme: 26 September / Eylül 2026</p>
+<h2>1. Kapsam ve geliştirici</h2>
+<p>Bu politika, CodExa tarafından sunulan 2048 Android uygulamasını (2048: Ultimate Edition / 2048 Ultimate) ve iOS uygulamasını (2048 - Number Merge Puzzle) kapsar. Uygulama kimliği <code>com.codexa.game2048</code> şeklindedir. Özellikler ve veri işleme platforma ve sürüme göre aşağıda açıklanan şekilde değişir. İletişim: <a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a>. Bu metni okumak veya uygulamayı yüklemek, ayrıca gereken veri işleme ya da takip izninin yerine geçmez.</p>
+<h2>2. Oyun verileri ve hesaplar</h2>
+<ul><li><strong>İki platform:</strong> desteklenen puanlar, tercihler ve oyun kayıtları cihazda saklanır. Mevcut uygulamalarda oyun ilerlemesini Firestore ile bulutta eşitleme bulunmaz.</li><li><strong>Android:</strong> Firebase Authentication ile e-posta/parola, Google hesabı ve anonim misafir girişi desteklenir. Seçilen yönteme göre hesap kimliği, e-posta, kimlik doğrulama bilgileri ve Google girişinin sağladığı profil bilgileri işlenir. Misafir girişi anonim bir hesap kimliği oluşturur. Bu hizmet hesap erişimi ve güvenliği içindir; oyun ilerlemesinin bulutta saklandığı anlamına gelmez.</li><li><strong>iOS:</strong> hesap oluşturma, Google ile giriş ve Firebase Authentication kullanılmaz. Oynamak için bizde hesap açmanız gerekmez.</li></ul>
+<h2>3. Reklamlar ve teknik veriler</h2>
+<p>Ücretsiz oyunda Google AdMob banner, geçiş ve kullanıcının seçtiği ödüllü reklamlar bulunabilir. Biçimler ve ödüller platforma ve sürüme göre değişir. Google reklam hizmetleri IP adresi ve bundan tahmin edilen yaklaşık konum, cihaz/reklam tanımlayıcıları, reklam gösterimleri ve etkileşimleri, uygulama etkileşimleri, çökme, performans ve tanı verilerini işleyebilir. Amaçlar reklam sunma ve ölçme, analiz, kötüye kullanımı önleme ve hizmet güvenilirliğidir. Reklamsız satın alma geçmişte işlenmiş verileri kendiliğinden silmez.</p>
+<p>Reklam içeren iOS sürümlerinde Google User Messaging Platform, uygulanabilir izin akışlarını yönetir. Uygun cihazlarda Apple Uygulama İzleme Şeffaflığı ekranı, takip amacıyla IDFA erişiminden önce izin ister. İzni reddetmek oynamayı engellemez; izin reddedildiğinde IDFA reklam isteklerine eklenmez. Diğer reklam verileri yine işlenebilir. Reklamlar ve gizlilik mesajları bölgeye, cihaz ayarlarına, izin durumuna ve sürüme bağlıdır.</p>
+<p>Sunulduğu durumlarda uygulamadaki Gizlilik seçenekleri bölümünden tercihlerinizi değiştirebilirsiniz. iOS izleme izni Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden değiştirilebilir. Android reklam kontrolleri cihazın Google/Reklam gizliliği ayarlarındadır; konumu Android sürümüne göre değişir. Bu ayarlar tüm reklamları kaldırmayabilir.</p>
+<h2>4. Satın almalar</h2>
+<p>Android satın almaları Google Play Billing; iOS satın alma ve geri yüklemeleri Apple StoreKit ve App Store üzerinden yürütülür. Uygulama, sahipliği doğrulamak ve hakları geri yüklemek için gerekli ürün/işlem bilgilerini işler. Kart bilgilerinizi almayız. iOS 2048 Pro reklamları kaldıran ve sınırsız geri alma sağlayan isteğe bağlı tek seferlik satın almadır. Açılışta geçerli Pro hakkı saptanırsa reklamlar başlatılmaz; oturum sırasında Pro satın alındığında sonraki reklam gösterimleri durur. Android hakları kendi satın alma ekranında belirtilir. Yerel fiyatlar ve satın alma kayıtları ilgili mağaza tarafından yönetilir.</p>
+<h2>5. Hizmet sağlayıcıları ve paylaşım</h2>
+<p>Google, reklamları ve Android kimlik doğrulamasını; Google veya Apple kendi mağazalarındaki satın almaları işler. Destek için e-posta gönderirseniz yanıtlamak amacıyla adresinizi ve gönderdiğiniz bilgileri alırız. Sağlayıcılar, kendi politikaları ve geçerli güvenceler kapsamında ülkeniz dışında veri işleyebilir. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>, <a href="https://firebase.google.com/support/privacy">Firebase gizlilik bilgileri</a>, <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads veri açıklaması</a> ve <a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a>.</p>
+<h2>6. Saklama, silme ve haklarınız</h2>
+<p>Yerel oyun verileri sıfırlanana, temizlenene veya uygulamayla kaldırılana kadar cihazda kalır; cihaz yedekleri ayarlarınıza göre kopya saklayabilir. Uygulamayı kaldırmak Android Firebase hesabını veya mağaza satın alma kayıtlarını otomatik olarak silmez.</p>
+<p>Android hesabınızı ya da kontrolümüzdeki kişisel verilerinizi silmek için <a href="mailto:exaque2@gmail.com?subject=2048%20Hesap%20Silme">exaque2@gmail.com</a> adresine “2048 Hesap Silme” konusuyla platformunuzu ve varsa hesap e-postanızı veya kullanıcı kimliğinizi gönderin. Parola göndermeyin. Hesap sahipliğini doğrulamak için gerekli asgari bilgiyi isteyebiliriz. Talep, kimlik doğrulama hesabını ve kontrolümüzdeki ilişkili verileri kapsar; reklam sağlayıcısı verileri ve mağaza işlem kayıtları ilgili sağlayıcının saklama/silme süreçlerine tabidir. Yasal, güvenlik veya işlem yükümlülükleri için gerekli bilgiler bu amaçlarla tutulabilir. iOS’ta silinecek uygulama hesabı bulunmaz.</p>
+<p>Erişim, düzeltme, silme veya geçerli gizlilik haklarınız için de bize ulaşabilirsiniz. İzinler sunulan kontrollerden geri çekilebilir; bu işlem önceki hukuka uygun işlemeyi geriye dönük kaldırmaz. Şikâyet için ilgili veri koruma kurumuna başvurabilirsiniz. Hizmet verileri sağlayıcıların saklama politikalarına tabidir; tüm sağlayıcı ve yedeklerden anında silme taahhüt etmiyoruz.</p>
+<h2>7. Çocuklar, güvenlik ve güncellemeler</h2>
+<p>Çocuklardan destek amacıyla kişisel bilgi istemeyiz. Bir çocuğun kişisel bilgi paylaştığını düşünen ebeveyn veya veli, inceleme ve silme desteği için bize ulaşabilir. Mağaza yaş derecelendirmesi içerik uygunluğunu belirtir; veri işleme için veli izni yerine geçmez. Kimlik doğrulama ve ödeme hizmetleri sağlayıcılarının güvenlik önlemlerini kullanır; mutlak güvenlik garanti edilemez. Veri uygulamalarındaki önemli değişiklikler bu sayfada güncel tarihle açıklanır; gereken durumlarda ek bildirim veya izin sunulur.</p></article></div></div>
+</main>
+<footer class="foot c-cobalt"><div class="w"><div><h2>CodExa</h2><p><span data-u="en">Math, logic and classroom apps, made in Türkiye.</span><span data-u="tr" lang="tr">Matematik, mantık ve sınıf uygulamaları. Türkiye’de yapılıyor.</span></p><p><a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a></p></div>
+<div><h3><span data-u="en">Explore</span><span data-u="tr" lang="tr">Keşfet</span></h3><ul><li><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></li><li><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a></li><li><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></li></ul></div>
+<div><h3><span data-u="en">Help and privacy</span><span data-u="tr" lang="tr">Destek ve gizlilik</span></h3><ul><li><a href="../support.html"><span data-u="en">Support by app</span><span data-u="tr" lang="tr">Uygulamaya göre destek</span></a></li><li><a href="../privacy_policy.html"><span data-u="en">General privacy policy</span><span data-u="tr" lang="tr">Genel gizlilik politikası</span></a></li></ul></div></div></footer>
+<script src="../assets/v2/site.js?v=3.0.6"></script>
+</body>
+</html>

@@ -1,78 +1,27 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" data-ui="en" data-title-en="Knight’s Tour | CodExa" data-title-tr="At Turu | CodExa">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title data-i18n="page_title">At Satrancı — CodExa</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap">
-  <link rel="stylesheet" href="../assets/css/project-template.css">
-  <style>
-    :root {
-
-    --accent-primary: #8b5cf6;
-    --accent-secondary: #ec4899;
-    --bg-main: #1e1b4b;
-    --bg-card: rgba(49, 46, 129, .68);
-    --glow-1: rgba(139, 92, 246, .15);
-    --glow-2: rgba(236, 72, 153, .09);
-    --glow-3: rgba(139, 92, 246, .1);
-    }
-  </style>
-  <link rel="stylesheet" href="../brand-system.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knight’s Tour | CodExa</title><meta name="description" content="Move one chess knight over every square without landing on any twice. The board is a network and each legal knight move is a link. A tour visits every point once, which is a…">
+<link rel="canonical" href="https://cod-exa.github.io/atsatranci/"><link rel="icon" href="../assets/v2/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="Knight’s Tour | CodExa"><meta property="og:description" content="Move one chess knight over every square without landing on any twice. The board is a network and each legal knight move is a link. A tour visits every point once, which is a…"><meta property="og:type" content="website"><meta property="og:url" content="https://cod-exa.github.io/atsatranci/"><meta property="og:image" content="https://cod-exa.github.io/assets/v2/share.png"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffce1f">
+<link rel="preload" href="../assets/v2/type/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/v2/live.css?v=3.0.6"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Knight’s Tour", "operatingSystem": "iOS, Android", "applicationCategory": "GameApplication", "description": "Move one chess knight over every square without landing on any twice.", "url": "https://cod-exa.github.io/atsatranci/", "author": {"@type": "Organization", "name": "CodExa"}}</script>
 </head>
 <body>
-  <div class="shell">
-    <nav class="topbar">
-      <a class="brand" href="../index.html"><img src="assets/app-icon.jpg" alt=""><span>CodExa</span></a>
-      <a class="back" href="../index.html" data-i18n="back">← Portal</a>
-    </nav>
-    <main>
-      <section class="hero">
-        <div>
-          <div class="eyebrow" data-i18n="eyebrow">Zeka ve Hamle</div>
-          <h1 data-i18n="app_title">Knight<br><span>Tour</span></h1>
-          <p class="lead" data-i18n="lead">Atın L şeklindeki hamleleriyle satranç tahtasında tüm kareleri gez.</p>
-          <div class="status" data-i18n="status">Yayında</div>
-          <div class="actions">
-            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.atsatranci.knight_tour&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" data-i18n="google_play_knight">Google Play: Zeka Oyunu</a>
-            <a class="button primary" href="https://play.google.com/store/apps/details?id=com.codexa.atsatrancitam&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" data-i18n="google_play_classic">Google Play: Klasik</a>
-            <a class="button secondary" href="support.html" data-i18n="support">Destek</a>
-          </div>
-        </div>
-        <div class="hero-art"><img src="assets/app-icon.jpg" alt="App Icon"></div>
-      </section>
-
-      <section class="section" style="padding-top: 0; text-align: center; margin-top: 40px;">
-        <h2 data-i18n="legal_title" style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 20px;">Yasal & Destek</h2>
-        <div class="legal-links" style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-          <a href="privacy.html" data-i18n="link_privacy" style="color: var(--accent-primary); text-decoration: none; border-bottom: 1px dashed var(--border-highlight); font-weight: 600; padding-bottom: 2px;">Gizlilik Politikası</a>
-          <a href="terms.html" data-i18n="link_terms" style="color: var(--accent-primary); text-decoration: none; border-bottom: 1px dashed var(--border-highlight); font-weight: 600; padding-bottom: 2px;">Kullanım Koşulları</a>
-          <a href="support.html" data-i18n="link_support" style="color: var(--accent-primary); text-decoration: none; border-bottom: 1px dashed var(--border-highlight); font-weight: 600; padding-bottom: 2px;">Destek & Yardım</a>
-        </div>
-      </section>
-    </main>
-    <footer><span data-i18n="footer">© 2026 CodExa. Tüm hakları saklıdır.</span></footer>
-  </div>
-  <script>
-    window.PAGE_TRANSLATIONS = {
-      page_title: { tr: 'At Satrancı — CodExa', en: 'Knight Tour — CodExa' },
-      app_title: { tr: 'At<br><span>Satrancı</span>', en: 'Knight<br><span>Tour</span>' },
-      back: { tr: '← Portala dön', en: '← Back to portal' },
-      eyebrow: { tr: 'Zeka ve Hamle', en: 'Chess Logic' },
-      lead: { tr: 'Atın L şeklindeki hamleleriyle satranç tahtasında tüm kareleri gez.', en: 'Guide the knight across every square of the chessboard using its distinctive L-shaped moves.' },
-      status: { tr: 'Yayında', en: 'Live on Google Play' },
-      google_play_knight: { tr: 'Google Play: Zeka Oyunu', en: 'Google Play: Knight Tour' },
-      google_play_classic: { tr: 'Google Play: Klasik', en: 'Google Play: Classic Edition' },
-      support: { tr: 'Destek', en: 'Support' },
-      legal_title: { tr: "Yasal & Destek", en: "Legal & Support" },
-      link_privacy: { tr: "Gizlilik Politikası", en: "Privacy Policy" },
-      link_terms: { tr: "Kullanım Koşulları", en: "Terms of Use" },
-      link_support: { tr: "Destek & Yardım", en: "Support & Help" },
-      footer: { tr: '© 2026 CodExa. Tüm hakları saklıdır.', en: '© 2026 CodExa. All rights reserved.' }
-    };
-  </script>
-  <script src="../i18n.js?v=20260828"></script>
-  <script src="../brand-shell.js?v=20260828"></script>
+<a class="skip" href="#main"><span data-u="en">Skip to content</span><span data-u="tr" lang="tr">İçeriğe geç</span></a>
+<div class="enter c-yellow" aria-hidden="true"></div><div class="rods" aria-hidden="true"></div>
+<header class="top c-yellow"><div class="w"><a class="logo" href="../index.html"><svg viewBox="0 0 33 33" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="3" fill="#ff85b8"/><path d="M24 1l8 14H16z" fill="#2b46f2"/><circle cx="8" cy="25" r="7" fill="#2ad196"/><rect x="17" y="18" width="15" height="14" rx="7" fill="#1b1440"/></svg>CodExa</a><nav aria-label="Main"><a href="../products.html"><span data-u="en">Apps</span><span data-u="tr" lang="tr">Uygulamalar</span></a><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></nav><div class="lang"><button type="button" value="en" aria-pressed="true" aria-label="English">EN</button><button type="button" value="tr" aria-pressed="false" aria-label="Türkçe">TR</button></div></div></header>
+<main id="main">
+<div class="c-yellow"><div class="w crumb"><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></div>
+<section class="w ahead"><div><img class="ic" src="assets/app-icon.jpg" alt="" width="76" height="76"><h1><span data-u="en">Knight’s Tour</span><span data-u="tr" lang="tr">At Turu</span></h1><p class="sub"><span data-u="en">Move one chess knight over every square without landing on any twice.</span><span data-u="tr" lang="tr">Tek bir atla tahtadaki her kareye yalnızca bir kez uğra.</span></p><div class="row"><a class="btn" href="https://apps.apple.com/app/id6813992713" rel="noopener">App Store</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.atsatranci.knight_tour" rel="noopener">Google Play</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=com.codexa.atsatrancitam" rel="noopener"><span data-u="en">Google Play: classic edition</span><span data-u="tr" lang="tr">Google Play: klasik sürüm</span></a></div></div><div><button class="touch" type="button" aria-label="Draw the tour again"><svg class="fig" viewBox="0 0 400 400" data-fig="trace" role="img" aria-label="A closed knight’s tour of the chessboard"><polyline class="hot" style="stroke-width:5" points="75,125 25,25 125,75 225,25 325,75 375,175 325,275 375,375 275,325 375,275 325,375 225,325 125,375 25,325 75,225 25,125 75,25 175,75 275,25 375,75 275,125 325,25 375,125 325,225 375,325 275,375 175,325 75,375 25,275 125,325 25,375 75,275 25,175 75,75 175,25 275,75 375,25 325,125 375,225 325,325 225,375 275,275 325,175 225,225 125,175 25,225 125,275 175,375 75,325 175,275 275,225 225,125 175,225 75,175 25,75 125,25 175,125 275,175 225,275 125,225 225,175 125,125 225,75 175,175 75,125"/><circle class="ful" cx="25" cy="25" r="3"/><circle class="ful" cx="75" cy="25" r="3"/><circle class="ful" cx="125" cy="25" r="3"/><circle class="ful" cx="175" cy="25" r="3"/><circle class="ful" cx="225" cy="25" r="3"/><circle class="ful" cx="275" cy="25" r="3"/><circle class="ful" cx="325" cy="25" r="3"/><circle class="ful" cx="375" cy="25" r="3"/><circle class="ful" cx="25" cy="75" r="3"/><circle class="ful" cx="75" cy="75" r="3"/><circle class="ful" cx="125" cy="75" r="3"/><circle class="ful" cx="175" cy="75" r="3"/><circle class="ful" cx="225" cy="75" r="3"/><circle class="ful" cx="275" cy="75" r="3"/><circle class="ful" cx="325" cy="75" r="3"/><circle class="ful" cx="375" cy="75" r="3"/><circle class="ful" cx="25" cy="125" r="3"/><circle class="ful" cx="75" cy="125" r="3"/><circle class="ful" cx="125" cy="125" r="3"/><circle class="ful" cx="175" cy="125" r="3"/><circle class="ful" cx="225" cy="125" r="3"/><circle class="ful" cx="275" cy="125" r="3"/><circle class="ful" cx="325" cy="125" r="3"/><circle class="ful" cx="375" cy="125" r="3"/><circle class="ful" cx="25" cy="175" r="3"/><circle class="ful" cx="75" cy="175" r="3"/><circle class="ful" cx="125" cy="175" r="3"/><circle class="ful" cx="175" cy="175" r="3"/><circle class="ful" cx="225" cy="175" r="3"/><circle class="ful" cx="275" cy="175" r="3"/><circle class="ful" cx="325" cy="175" r="3"/><circle class="ful" cx="375" cy="175" r="3"/><circle class="ful" cx="25" cy="225" r="3"/><circle class="ful" cx="75" cy="225" r="3"/><circle class="ful" cx="125" cy="225" r="3"/><circle class="ful" cx="175" cy="225" r="3"/><circle class="ful" cx="225" cy="225" r="3"/><circle class="ful" cx="275" cy="225" r="3"/><circle class="ful" cx="325" cy="225" r="3"/><circle class="ful" cx="375" cy="225" r="3"/><circle class="ful" cx="25" cy="275" r="3"/><circle class="ful" cx="75" cy="275" r="3"/><circle class="ful" cx="125" cy="275" r="3"/><circle class="ful" cx="175" cy="275" r="3"/><circle class="ful" cx="225" cy="275" r="3"/><circle class="ful" cx="275" cy="275" r="3"/><circle class="ful" cx="325" cy="275" r="3"/><circle class="ful" cx="375" cy="275" r="3"/><circle class="ful" cx="25" cy="325" r="3"/><circle class="ful" cx="75" cy="325" r="3"/><circle class="ful" cx="125" cy="325" r="3"/><circle class="ful" cx="175" cy="325" r="3"/><circle class="ful" cx="225" cy="325" r="3"/><circle class="ful" cx="275" cy="325" r="3"/><circle class="ful" cx="325" cy="325" r="3"/><circle class="ful" cx="375" cy="325" r="3"/><circle class="ful" cx="25" cy="375" r="3"/><circle class="ful" cx="75" cy="375" r="3"/><circle class="ful" cx="125" cy="375" r="3"/><circle class="ful" cx="175" cy="375" r="3"/><circle class="ful" cx="225" cy="375" r="3"/><circle class="ful" cx="275" cy="375" r="3"/><circle class="ful" cx="325" cy="375" r="3"/><circle class="ful" cx="375" cy="375" r="3"/><circle class="dot" cx="75" cy="125" r="12"/></svg></button></div></section></div>
+<section class="sec"><div class="w two"><h2 class="mid"><span data-u="en">Hamiltonian paths</span><span data-u="tr" lang="tr">Hamilton yolları</span></h2><p class="state"><span data-u="en">The board is a network and each legal knight move is a link. A tour visits every point once, which is a question mathematicians still study on bigger networks.</span><span data-u="tr" lang="tr">Tahta bir ağdır; atın her geçerli hamlesi bir bağlantıdır. Tur, her noktaya bir kez uğrar. Matematikçiler bu soruyu büyük ağlarda hâlâ inceliyor.</span></p></div></section><section class="sec" style="padding-top:0"><div class="w two"><h2 class="mid"><span data-u="en">What you do</span><span data-u="tr" lang="tr">Ne yaparsın?</span></h2><ul class="do"><li class="c-sky"><span data-u="en">Start on a 5×5 board and work up</span><span data-u="tr" lang="tr">5×5 tahtayla başla, büyüt</span></li><li class="c-green"><span data-u="en">Classic boards and boards with blocked squares</span><span data-u="tr" lang="tr">Klasik ve engelli tahtalar</span></li><li class="c-pink"><span data-u="en">No chess experience needed</span><span data-u="tr" lang="tr">Satranç bilmen gerekmez</span></li></ul></div></section>
+<section class="sec"><div class="w"><h2 class="mid" style="margin-bottom:40px"><span data-u="en">Close to this idea</span><span data-u="tr" lang="tr">Bu fikre yakın olanlar</span></h2><div><article class="app c-orange" data-g="paths" data-t="one line tek çizgi draw every line once without lifting your finger. parmağını kaldırmadan her çizgiyi bir kez çiz. euler paths euler yolları"><img class="ic" src="../one-line-math-game/assets/app-icon-512.png" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../one-line-math-game/index.html"><span data-u="en">One Line</span><span data-u="tr" lang="tr">Tek Çizgi</span></a></h3><p class="id"><span data-u="en">Euler paths</span><span data-u="tr" lang="tr">Euler yolları</span></p></div><p class="d"><span data-u="en">Draw every line once without lifting your finger.</span><span data-u="tr" lang="tr">Parmağını kaldırmadan her çizgiyi bir kez çiz.</span></p><div class="st"><a href="https://play.google.com/store/apps/details?id=com.codexa.izatlas" rel="noopener" aria-label="One Line, Google Play">Google Play</a></div></article><article class="app c-pink" data-g="strategy" data-t="nim master nim master take counters, corner your opponent, and learn why the winner won. taş al, rakibini köşeye sıkıştır ve kazananın neden kazandığını öğren. winning positions kazanan konumlar"><img class="ic" src="../nimmaster/assets/app-icon.jpg" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../nimmaster/index.html">Nim Master</a></h3><p class="id"><span data-u="en">Winning positions</span><span data-u="tr" lang="tr">Kazanan konumlar</span></p></div><p class="d"><span data-u="en">Take counters, corner your opponent, and learn why the winner won.</span><span data-u="tr" lang="tr">Taş al, rakibini köşeye sıkıştır ve kazananın neden kazandığını öğren.</span></p><div class="st"><a href="https://apps.apple.com/app/id6814282017" rel="noopener" aria-label="Nim Master, App Store">App Store</a><a href="https://play.google.com/store/apps/details?id=com.exaque.nimmaster.nimMaster" rel="noopener" aria-label="Nim Master, Google Play">Google Play</a></div></article><article class="app c-violet" data-g="strategy" data-t="lights out işıkları söndür press a light and its neighbors flip too. turn them all off. bir ışığa bas, komşuları da değişsin. hepsini söndür. parity teklik ve çiftlik"><img class="ic" src="../lights-out/assets/app-icon-512.png" alt="" width="56" height="56" loading="lazy"><div><h3><a href="../lights-out/index.html"><span data-u="en">Lights Out</span><span data-u="tr" lang="tr">Işıkları Söndür</span></a></h3><p class="id"><span data-u="en">Parity</span><span data-u="tr" lang="tr">Teklik ve çiftlik</span></p></div><p class="d"><span data-u="en">Press a light and its neighbors flip too. Turn them all off.</span><span data-u="tr" lang="tr">Bir ışığa bas, komşuları da değişsin. Hepsini söndür.</span></p><div class="st"><a href="https://play.google.com/store/apps/details?id=com.codexa.lightsout" rel="noopener" aria-label="Lights Out, Google Play">Google Play</a></div></article></div>
+<p class="links" style="margin-top:48px"><a href="privacy.html"><span data-u="en">Privacy</span><span data-u="tr" lang="tr">Gizlilik</span></a><a href="terms.html"><span data-u="en">Terms</span><span data-u="tr" lang="tr">Koşullar</span></a><a href="support.html"><span data-u="en">Support</span><span data-u="tr" lang="tr">Destek</span></a></p></div></section>
+</main>
+<footer class="foot c-cobalt"><div class="w"><div><h2>CodExa</h2><p><span data-u="en">Math, logic and classroom apps, made in Türkiye.</span><span data-u="tr" lang="tr">Matematik, mantık ve sınıf uygulamaları. Türkiye’de yapılıyor.</span></p><p><a href="mailto:exaque2@gmail.com">exaque2@gmail.com</a></p></div>
+<div><h3><span data-u="en">Explore</span><span data-u="tr" lang="tr">Keşfet</span></h3><ul><li><a href="../products.html"><span data-u="en">All apps</span><span data-u="tr" lang="tr">Bütün uygulamalar</span></a></li><li><a href="../index.html#teachers"><span data-u="en">For teachers</span><span data-u="tr" lang="tr">Öğretmenler için</span></a></li><li><a href="../index.html#about"><span data-u="en">About</span><span data-u="tr" lang="tr">Hakkında</span></a></li></ul></div>
+<div><h3><span data-u="en">Help and privacy</span><span data-u="tr" lang="tr">Destek ve gizlilik</span></h3><ul><li><a href="../support.html"><span data-u="en">Support by app</span><span data-u="tr" lang="tr">Uygulamaya göre destek</span></a></li><li><a href="../privacy_policy.html"><span data-u="en">General privacy policy</span><span data-u="tr" lang="tr">Genel gizlilik politikası</span></a></li></ul></div></div></footer>
+<script src="../assets/v2/site.js?v=3.0.6"></script>
 </body>
 </html>
