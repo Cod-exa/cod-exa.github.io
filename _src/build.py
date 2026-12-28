@@ -12,7 +12,7 @@ PLAY='https://play.google.com/store/apps/details?id='; IOS='https://apps.apple.c
 MARK='<rect x="1" y="1" width="14" height="14" rx="3" fill="#ff85b8"/><path d="M24 1l8 14H16z" fill="#2b46f2"/><circle cx="8" cy="25" r="7" fill="#2ad196"/><rect x="17" y="18" width="15" height="14" rx="7" fill="#1b1440"/>'
 ICON='<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -3 39 39"><rect x="-3" y="-3" width="39" height="39" rx="9" fill="#ffce1f"/>'+MARK+'</svg>'
 COL='yellow orange pink green sky cobalt violet'.split()
-FIX={'hanoikulesi':'cobalt','one-line-math-game':'orange','lights-out':'violet','compoundia':'pink','numbeats':'sky','vibecam':'green','stackingbalance':'yellow','nimmaster':'pink','atsatranci':'yellow','grid-heist-vault-breaker':'orange','classtings':'violet','visual-timer':'orange','math-meadow':'green','carpma-oyunu':'sky','vibecam-android':'violet','kakuro':'cobalt','kenken':'pink','2048':'orange','resonant':'sky','robokinematics':'cobalt'}
+FIX={'hanoikulesi':'cobalt','one-line-math-game':'orange','lights-out':'violet','compoundia':'pink','numbeats':'sky','vibecam':'green','stackingbalance':'yellow','mothbreak':'orange','nimmaster':'pink','atsatranci':'yellow','grid-heist-vault-breaker':'orange','classtings':'violet','visual-timer':'orange','math-meadow':'green','carpma-oyunu':'sky','vibecam-android':'violet','kakuro':'cobalt','kenken':'pink','2048':'orange','resonant':'sky','robokinematics':'cobalt'}
 col=lambda s:'c-'+FIX.get(s,COL[[a['slug'] for a in APPS].index(s)%7])
 LIVE=[a for a in APPS if a['status']=='live']
 def page(path,title,desc,body,cur='',extra='',noindex=False,plain=False,c='c-yellow'):
@@ -60,7 +60,7 @@ def card(a,r=''):
     return f'<article class="app {col(a["slug"])}" data-g="{" ".join(a["groups"])}" data-t="{e(t)}">{ic(a,r)}<div><h3><a href="{r}{a["slug"]}/index.html">{T(a["name"])}</a></h3><p class="id">{T(a["idea"])}</p></div><p class="d">{T(a["line"])}</p><div class="st">{stores(a)}</div></article>'
 by={a['slug']:a for a in APPS}
 # ---------- ana sayfa
-FX={'hanoikulesi':'2<sup>5</sup> − 1 = 31','lights-out':'1 + 1 = 0','compoundia':'<i>P</i>(7) = 6/36','numbeats':'<i>F<sub>n</sub></i> = <i>F</i><sub><i>n</i>−1</sub> + <i>F</i><sub><i>n</i>−2</sub>','vibecam':'<i>y</i> = <i>a</i> cosh(<i>x</i>/<i>a</i>)','stackingbalance':'1/2 + 1/4 + 1/6 + …',
+FX={'hanoikulesi':'2<sup>5</sup> − 1 = 31','lights-out':'1 + 1 = 0','compoundia':'<i>P</i>(7) = 6/36','numbeats':'<i>F<sub>n</sub></i> = <i>F</i><sub><i>n</i>−1</sub> + <i>F</i><sub><i>n</i>−2</sub>','vibecam':'<i>y</i> = <i>a</i> cosh(<i>x</i>/<i>a</i>)','stackingbalance':'1/2 + 1/4 + 1/6 + …','mothbreak':'1 + 2 + 1 ≥ 3',
 'kakuro':'1 + 2 + 4 = 7','kenken':'3 × 4 = 2 × 6','math-crosswords':'7 + 5 = 12 = 3 × 4','2048':'2<sup>11</sup> = 2048','carpma-oyunu':'7 × 8 = 56','math-meadow':'2 + 3 = 5','robokinematics':'<i>τ</i> = <i>m g x</i>','runesequence':'<i>a<sub>n</sub></i> = 2<i>a</i><sub><i>n</i>−1</sub>','mathroyale':'(<i>x</i> − <i>a</i>)<sup>2</sup> + (<i>y</i> − <i>b</i>)<sup>2</sup> = <i>r</i><sup>2</sup>','vibecam-android':'<i>dx</i>/<i>dt</i> = <i>σ</i>(<i>y</i> − <i>x</i>)','nimmaster':'13 = 3 × 4 + 1','mangala':'12 × 4 = 48'}
 fx=lambda s,c='':f'<span class="fx {c}">{FX[s]}</span>' if s in FX else ''
 TOUR=tour()
